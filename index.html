@@ -1,0 +1,3403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAARTHI: AI Learning Platform</title>
+    
+    <!-- Meta tags for sharing -->
+    <meta name="description" content="SAARTHI: An amazing AI-powered learning platform for kids! Interactive lessons, YouTube videos, quizzes, and progress tracking. Perfect for students, parents, and teachers.">
+    <meta name="keywords" content="education, learning, kids, AI, interactive, videos, quizzes, math, science, english, history, geography, art">
+    <meta name="author" content="SAARTHI Team">
+    
+    <!-- Open Graph tags for social media sharing -->
+    <meta property="og:title" content="SAARTHI: AI Learning Platform">
+    <meta property="og:description" content="Interactive learning platform with YouTube videos, quizzes, and progress tracking for students, parents, and teachers.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="">
+    <meta property="og:image" content="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI2MzAiIHZpZXdCb3g9IjAgMCAxMjAwIDYzMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iNjMwIiBmaWxsPSJ1cmwoI2dyYWRpZW50KSIvPgo8ZGVmcz4KPGxpbmVhckdyYWRpZW50IGlkPSJncmFkaWVudCIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiM2NjdlZWEiLz4KPHN0b3Agb2Zmc2V0PSI1MCUiIHN0b3AtY29sb3I9IiM3NjRiYTIiLz4KPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjZjA5M2ZiIi8+CjwvbGluZWFyR3JhZGllbnQ+CjwvZGVmcz4KPHRleHQgeD0iNjAwIiB5PSIzMDAiIGZvbnQtZmFtaWx5PSJmYW50YXN5LCBzZXJpZiIgZm9udC1zaXplPSI4MCIgZmlsbD0id2hpdGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkrDqWQ8L3RleHQ+Cjx0ZXh0IHg9IjYwMCIgeT0iNDAwIiBmb250LWZhbWlseT0iZmFudGFzeSwgc2VyaWYiIGZvbnQtc2l6ZT0iNDAiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5BSS1Qb3dlcmVkIExlYXJuaW5nIEFkdmVudHVyZTwvdGV4dD4KPHN2ZyB4PSI1MDAiIHk9IjE1MCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIyMDAiPgo8dGV4dCB4PSIxMDAiIHk9IjEwMCIgZm9udC1zaXplPSIxNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPvCfkqU8L3RleHQ+Cjwvc3ZnPgo8L3N2Zz4K">
+    
+    <!-- Twitter Card tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="SAARTHI: AI Learning Platform">
+    <meta name="twitter:description" content="Interactive learning platform with YouTube videos, quizzes, and progress tracking for students, parents, and teachers.">
+    <meta name="twitter:image" content="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI2MzAiIHZpZXdCb3g9IjAgMCAxMjAwIDYzMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iNjMwIiBmaWxsPSJ1cmwoI2dyYWRpZW50KSIvPgo8ZGVmcz4KPGxpbmVhckdyYWRpZW50IGlkPSJncmFkaWVudCIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiM2NjdlZWEiLz4KPHN0b3Agb2Zmc2V0PSI1MCUiIHN0b3AtY29sb3I9IiM3NjRiYTIiLz4KPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjZjA5M2ZiIi8+CjwvbGluZWFyR3JhZGllbnQ+CjwvZGVmcz4KPHRleHQgeD0iNjAwIiB5PSIzMDAiIGZvbnQtZmFtaWx5PSJmYW50YXN5LCBzZXJpZiIgZm9udC1zaXplPSI4MCIgZmlsbD0id2hpdGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkrDqWQ8L3RleHQ+Cjx0ZXh0IHg9IjYwMCIgeT0iNDAwIiBmb250LWZhbWlseT0iZmFudGFzeSwgc2VyaWYiIGZvbnQtc2l6ZT0iNDAiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5BSS1Qb3dlcmVkIExlYXJuaW5nIEFkdmVudHVyZTwvdGV4dD4KPHN2ZyB4PSI1MDAiIHk9IjE1MCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIyMDAiPgo8dGV4dCB4PSIxMDAiIHk9IjEwMCIgZm9udC1zaXplPSIxNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPvCfkqU8L3RleHQ+Cjwvc3ZnPgo8L3N2Zz4K">
+    
+    <!-- PWA Meta Tags -->
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#4a90e2">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="SAARTHI">
+    <meta name="msapplication-TileImage" content="/icons/icon-192x192.svg">
+    <meta name="msapplication-TileColor" content="#4a90e2">
+    
+    <!-- Apple Touch Icons -->
+    <link rel="apple-touch-icon" href="/icons/icon-192x192.svg">
+    <link rel="apple-touch-icon" sizes="152x152" href="/icons/icon-192x192.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/icon-192x192.svg">
+    <link rel="apple-touch-icon" sizes="167x167" href="/icons/icon-192x192.svg">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&display=swap');
+        * { font-family: 'Fredoka', cursive; }
+        
+        /* SIMPLE THEME OPTIONS - Just change the colors below! */
+        
+        /* 🎯 SIMPLE, CLEAN, AND AESTHETIC THEME */
+        .gradient-bg { background: linear-gradient(135deg, #7c3aed 0%, #2563eb 100%); }
+        .quest-card { background: #ffffff; border: 1px solid rgba(0,0,0,0.06); }
+        .mission-card { background: #ffffff; border: 1px solid rgba(0,0,0,0.06); }
+        .ai-bubble { background: #ffffff; border: 1px solid rgba(0,0,0,0.06); }
+        /* Ensure readable text on light cards even if utilities set text-white */
+        .enhanced-card { color: #1f2937 !important; }
+        
+        /* Subtle pastel subject backgrounds */
+        .math-gradient { background: linear-gradient(135deg, #FDE68A 0%, #FBBF24 100%); }
+        .science-gradient { background: linear-gradient(135deg, #BFDBFE 0%, #93C5FD 100%); }
+        .english-gradient { background: linear-gradient(135deg, #BBF7D0 0%, #86EFAC 100%); }
+        .history-gradient { background: linear-gradient(135deg, #E5E7EB 0%, #D1D5DB 100%); }
+        .geography-gradient { background: linear-gradient(135deg, #BAE6FD 0%, #7DD3FC 100%); }
+        .art-gradient { background: linear-gradient(135deg, #FDE2E2 0%, #FCA5A5 100%); }
+        
+        /* Animations */
+        .pulse { animation: pulse 2s infinite; }
+        .bounce { animation: bounce 1s infinite; }
+        .shake { animation: shake 0.5s; }
+        .float { animation: float 3s ease-in-out infinite; }
+        .wiggle { animation: wiggle 1s ease-in-out infinite; }
+        .rainbow { animation: rainbow 3s linear infinite; }
+        .sparkle { animation: sparkle 2s ease-in-out infinite; }
+        
+        @keyframes pulse { 
+            0%, 100% { opacity: 1; transform: scale(1); } 
+            50% { opacity: 0.8; transform: scale(1.05); } 
+        }
+        @keyframes bounce { 
+            0%, 20%, 53%, 80%, 100% { transform: translate3d(0,0,0); } 
+            40%, 43% { transform: translate3d(0,-30px,0); } 
+        }
+        @keyframes shake { 
+            0%, 100% { transform: translateX(0); } 
+            10%, 30%, 50%, 70%, 90% { transform: translateX(-10px); } 
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        @keyframes wiggle {
+            0%, 100% { transform: rotate(-3deg); }
+            50% { transform: rotate(3deg); }
+        }
+        @keyframes rainbow {
+            0% { filter: hue-rotate(0deg); }
+            100% { filter: hue-rotate(360deg); }
+        }
+        @keyframes sparkle {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.7; transform: scale(1.1); }
+        }
+        
+        .level-up { animation: levelUp 1s ease-in-out; }
+        @keyframes levelUp { 
+            0% { transform: scale(1); } 
+            50% { transform: scale(1.3); } 
+            100% { transform: scale(1); } 
+        }
+        
+        /* Child-friendly button styles */
+        .fun-button {
+            background: linear-gradient(135deg, #6366f1 0%, #3b82f6 100%);
+            border: none;
+            border-radius: 25px;
+            padding: 15px 30px;
+            font-size: 18px;
+            font-weight: 600;
+            color: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+        }
+        
+        .fun-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+        }
+        
+        .fun-button:active {
+            transform: translateY(-1px);
+        }
+        
+        /* Video player enhancements */
+        .video-container {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .video-placeholder {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .video-placeholder:hover {
+            transform: scale(1.02);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+        
+        /* Card enhancements */
+        .enhanced-card {
+            border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border: 3px solid transparent;
+            background-clip: padding-box;
+        }
+        
+        .enhanced-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+        
+        /* Progress bars with rainbow effect */
+        .rainbow-progress {
+            background: linear-gradient(90deg, #ff6b6b, #4ecdc4, #45b7d1, #96ceb4, #feca57, #ff9ff3);
+            background-size: 200% 100%;
+            animation: rainbow-slide 3s linear infinite;
+        }
+        
+        @keyframes rainbow-slide {
+            0% { background-position: 0% 50%; }
+            100% { background-position: 200% 50%; }
+        }
+        
+        /* Emoji animations */
+        .emoji-bounce {
+            display: inline-block;
+            /* Stop default bouncing; bounce only on hover */
+            animation: none !important;
+        }
+        .emoji-bounce:hover {
+            animation: bounce 1s infinite !important;
+        }
+        
+        .emoji-spin {
+            display: inline-block;
+            animation: spin 2s linear infinite;
+        }
+        
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 min-h-screen">
+    <!-- Language Selector (EN, HI, MR) -->
+    <div class="fixed bottom-3 right-3 bg-white/90 backdrop-blur border border-gray-200 rounded-xl px-3 py-2 shadow-lg" style="z-index:2147483647; pointer-events:auto;">
+        <label for="langSelect" class="text-sm font-medium text-gray-700 mr-2">Language</label>
+        <select id="langSelect" class="text-sm px-2 py-1 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-400">
+            <option value="en">English</option>
+            <option value="hi">हिन्दी</option>
+            <option value="mr">मराठी</option>
+        </select>
+    </div>
+    <!-- Hidden Google Translate container (required for the widget to attach) -->
+    <div id="google_translate_element" style="position: fixed; top: -9999px; left: -9999px;"></div>
+    <!-- Global Variables -->
+    <script>
+        const __app_id = 'saarthi-app';
+        const __firebase_config = {
+            apiKey: "demo-key",
+            authDomain: "saarthi.firebaseapp.com",
+            projectId: "saarthi-demo",
+            storageBucket: "saarthi-demo.appspot.com",
+            messagingSenderId: "123456789",
+            appId: "1:123456789:web:abcdef123456"
+        };
+        const __initial_auth_token = null;
+    </script>
+    <!-- Google Translate: limit to Hindi and Marathi, with persistence -->
+    <script>
+        // Persist and apply language via Google Translate
+        (function() {
+            // Minimal in-app dictionary for key headings to ensure accurate subject names
+            var i18nDict = {
+                hi: {
+                    'Math': 'गणित',
+                    'Mathematics': 'गणित',
+                    'Science': 'विज्ञान',
+                    'English': 'अंग्रेज़ी',
+                    'History': 'इतिहास',
+                    'Geography': 'भूगोल',
+                    'Art': 'कला',
+                    'Language': 'भाषा'
+                },
+                mr: {
+                    'Math': 'गणित',
+                    'Mathematics': 'गणित',
+                    'Science': 'विज्ञान',
+                    'English': 'इंग्रजी',
+                    'History': 'इतिहास',
+                    'Geography': 'भूगोल',
+                    'Art': 'कला',
+                    'Language': 'भाषा'
+                }
+            };
+
+            function translateUI(lang) {
+                try {
+                    var map = i18nDict[lang];
+                    var all = document.querySelectorAll('h1, h2, h3, h4, h5, h6, [data-i18n]');
+                    all.forEach(function(el) {
+                        var original = el.getAttribute('data-original-text');
+                        if (!original) {
+                            original = (el.textContent || '').trim();
+                            el.setAttribute('data-original-text', original);
+                        }
+                        if (!original) return;
+                        if (lang === 'en') {
+                            el.textContent = original;
+                            return;
+                        }
+                        if (map && Object.prototype.hasOwnProperty.call(map, original)) {
+                            el.textContent = map[original];
+                        }
+                    });
+                } catch (e) {}
+            }
+            function fireEvent(element, event) {
+                try {
+                    if (document.createEvent) {
+                        var evt = document.createEvent('HTMLEvents');
+                        evt.initEvent(event, true, true);
+                        element.dispatchEvent(evt);
+                    } else {
+                        var evt = document.createEventObject();
+                        element.fireEvent('on' + event, evt);
+                    }
+                } catch (e) {}
+            }
+
+            var __gtLoaded = false;
+            var __gtInitCalled = false;
+            var __setLangAttempts = 0;
+            var __maxSetLangAttempts = 20;
+            var __debounceTimer = null;
+
+            function ensureTranslateScript(callback) {
+                if (__gtLoaded) { callback && callback(); return; }
+                var existing = document.getElementById('google-translate-script');
+                if (existing) { return; }
+                var s = document.createElement('script');
+                s.id = 'google-translate-script';
+                s.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+                s.async = true;
+                s.defer = true;
+                s.onload = function(){ __gtLoaded = true; };
+                document.body.appendChild(s);
+                if (callback) {
+                    // Best-effort callback after a short delay
+                    setTimeout(callback, 500);
+                }
+            }
+
+            function setLang(langCode) {
+                var combo = document.querySelector('select.goog-te-combo');
+                if (!combo) {
+                    if (__setLangAttempts < __maxSetLangAttempts) {
+                        __setLangAttempts++;
+                        setTimeout(function() { setLang(langCode); }, 250);
+                    }
+                    return;
+                }
+                combo.value = langCode;
+                fireEvent(combo, 'change');
+                __setLangAttempts = 0;
+            }
+
+            function applySavedLanguage() {
+                var saved = localStorage.getItem('preferredLang') || 'en';
+                var selector = document.getElementById('langSelect');
+                if (selector) {
+                    selector.value = saved;
+                }
+                if (saved !== 'en') {
+                    ensureTranslateScript(function(){ setLang(saved); });
+                }
+                translateUI(saved);
+            }
+
+            window.googleTranslateElementInit = function() {
+                // Initialize the translate element but keep it hidden
+                new google.translate.TranslateElement({
+                    pageLanguage: 'en',
+                    includedLanguages: 'hi,mr',
+                    layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+                    autoDisplay: false
+                }, 'google_translate_element');
+                if (!__gtInitCalled) {
+                    __gtInitCalled = true;
+                    applySavedLanguage();
+                }
+
+                // Observe DOM changes and re-apply translation for dynamic content
+                try {
+                    var observer = new MutationObserver(function() {
+                        var current = localStorage.getItem('preferredLang') || 'en';
+                        if (__debounceTimer) clearTimeout(__debounceTimer);
+                        __debounceTimer = setTimeout(function(){
+                            if (current && current !== 'en') {
+                                setLang(current);
+                            }
+                            translateUI(current);
+                        }, 300);
+                    });
+                    observer.observe(document.body, { childList: true, subtree: true });
+                } catch (e) {}
+            };
+
+            // Hook up UI selector
+            document.addEventListener('DOMContentLoaded', function() {
+                var selector = document.getElementById('langSelect');
+                if (!selector) return;
+                selector.addEventListener('change', function(e) {
+                    var val = e.target.value;
+                    localStorage.setItem('preferredLang', val);
+                    if (val === 'en') {
+                        // Reset to English by reloading without translation
+                        var iframe = document.querySelector('iframe.goog-te-banner-frame');
+                        if (iframe) {
+                            // Best-effort close banner if present
+                            iframe.parentNode.removeChild(iframe);
+                        }
+                        // Remove Google Translate cookies (best-effort)
+                        document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
+                        document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=' + window.location.pathname + ';';
+                        location.reload();
+                    } else {
+                        ensureTranslateScript(function(){ setLang(val); });
+                    }
+                    translateUI(val);
+                });
+            });
+        })();
+    </script>
+    <!-- Google Translate script is lazy-loaded on demand for performance -->
+
+    <!-- Main App Container -->
+    <div id="app" class="min-h-screen">
+        <!-- Splash Screen -->
+        <div id="splash-screen" class="fixed inset-0 gradient-bg flex items-center justify-center z-50">
+            <div class="text-center text-white">
+                <div class="text-8xl mb-6 float">🎓</div>
+                <h1 class="text-6xl font-bold mb-4 rainbow">SAARTHI</h1>
+                <p class="text-2xl mb-8 sparkle">🌟 AI-Powered Learning Adventure 🌟</p>
+                <div class="w-80 bg-white bg-opacity-20 rounded-full h-4 mb-4">
+                    <div id="loading-bar" class="rainbow-progress h-4 rounded-full transition-all duration-500" style="width: 0%"></div>
+                </div>
+                <div class="flex justify-center space-x-2">
+                    <div class="emoji-bounce">🚀</div>
+                    <div class="emoji-bounce" style="animation-delay: 0.2s;">📚</div>
+                    <div class="emoji-bounce" style="animation-delay: 0.4s;">🎯</div>
+                    <div class="emoji-bounce" style="animation-delay: 0.6s;">🏆</div>
+                    <div class="emoji-bounce" style="animation-delay: 0.8s;">⭐</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Login Screen -->
+        <div id="login-screen" class="hidden min-h-screen gradient-bg flex items-center justify-center p-4">
+            <div class="bg-white rounded-3xl p-8 w-full max-w-md shadow-2xl border-4 border-yellow-200">
+                <div class="text-center mb-8">
+                    <div class="text-6xl mb-4 emoji-bounce">🚀</div>
+                    <h2 class="text-4xl font-bold text-gray-800 mb-3 rainbow">Welcome to SAARTHI!</h2>
+                    <p class="text-gray-600 text-lg">Choose your role to start the adventure!</p>
+                </div>
+                
+                <!-- Role Selection -->
+                <div class="mb-6">
+                    <div class="flex space-x-2 mb-4">
+                        <button id="role-student" class="flex-1 py-3 px-4 rounded-2xl border-3 border-blue-500 bg-gradient-to-r from-blue-500 to-purple-600 text-white font-bold transition-all duration-300 hover:scale-105 shadow-lg">
+                            <span class="emoji-bounce">👨‍🎓</span> Student
+                        </button>
+                        <button id="role-parent" class="flex-1 py-3 px-4 rounded-2xl border-3 border-gray-200 text-gray-600 font-bold hover:border-green-500 hover:text-green-600 hover:bg-green-50 transition-all duration-300 hover:scale-105 shadow-lg">
+                            <span class="emoji-bounce">👨‍👩‍👧‍👦</span> Parent
+                        </button>
+                        <button id="role-teacher" class="flex-1 py-3 px-4 rounded-2xl border-3 border-gray-200 text-gray-600 font-bold hover:border-purple-500 hover:text-purple-600 hover:bg-purple-50 transition-all duration-300 hover:scale-105 shadow-lg">
+                            <span class="emoji-bounce">👨‍🏫</span> Teacher
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Student Login Form -->
+                <div id="student-login" class="space-y-4">
+                    <input type="text" id="student-name" placeholder="Enter your name" 
+                           class="w-full p-4 border-2 border-gray-200 rounded-xl text-lg focus:border-blue-500 focus:outline-none">
+                    <input type="text" id="school-name" placeholder="Enter your school" 
+                           class="w-full p-4 border-2 border-gray-200 rounded-xl text-lg focus:border-blue-500 focus:outline-none">
+                    <input type="email" id="student-email" placeholder="Enter your email (optional)" 
+                           class="w-full p-4 border-2 border-gray-200 rounded-xl text-lg focus:border-blue-500 focus:outline-none">
+                    <button id="start-learning" 
+                            class="w-full bg-gradient-to-r from-blue-500 to-purple-600 text-white py-4 rounded-2xl text-xl font-bold hover:from-blue-600 hover:to-purple-700 transition-all duration-300 hover:scale-105 shadow-lg">
+                        <span class="emoji-bounce">🚀</span> Start Learning Journey! <span class="emoji-bounce ml-2">📚</span>
+                    </button>
+                </div>
+
+                <!-- Parent Login Form -->
+                <div id="parent-login" class="space-y-4 hidden">
+                    <input type="text" id="parent-name" placeholder="Enter your name" 
+                           class="w-full p-4 border-2 border-gray-200 rounded-xl text-lg focus:border-green-500 focus:outline-none">
+                    <input type="email" id="parent-email" placeholder="Enter your email" 
+                           class="w-full p-4 border-2 border-gray-200 rounded-xl text-lg focus:border-green-500 focus:outline-none">
+                    <input type="text" id="child-name" placeholder="Enter your child's name" 
+                           class="w-full p-4 border-2 border-gray-200 rounded-xl text-lg focus:border-green-500 focus:outline-none">
+                    <button id="parent-access" 
+                            class="w-full bg-gradient-to-r from-green-500 to-emerald-600 text-white py-4 rounded-2xl text-xl font-bold hover:from-green-600 hover:to-emerald-700 transition-all duration-300 hover:scale-105 shadow-lg">
+                        <span class="emoji-bounce">👨‍👩‍👧‍👦</span> Access Parent Dashboard <span class="emoji-bounce ml-2">📊</span>
+                    </button>
+                </div>
+
+                <!-- Teacher Login Form -->
+                <div id="teacher-login" class="space-y-4 hidden">
+                    <input type="text" id="teacher-name" placeholder="Enter your name" 
+                           class="w-full p-4 border-2 border-gray-200 rounded-xl text-lg focus:border-purple-500 focus:outline-none">
+                    <input type="email" id="teacher-email" placeholder="Enter your email" 
+                           class="w-full p-4 border-2 border-gray-200 rounded-xl text-lg focus:border-purple-500 focus:outline-none">
+                    <input type="text" id="teacher-school" placeholder="Enter your school" 
+                           class="w-full p-4 border-2 border-gray-200 rounded-xl text-lg focus:border-purple-500 focus:outline-none">
+                    <button id="teacher-access" 
+                            class="w-full bg-gradient-to-r from-purple-500 to-indigo-600 text-white py-4 rounded-2xl text-xl font-bold hover:from-purple-600 hover:to-indigo-700 transition-all duration-300 hover:scale-105 shadow-lg">
+                        <span class="emoji-bounce">👨‍🏫</span> Access Teacher Dashboard <span class="emoji-bounce ml-2">📈</span>
+                    </button>
+                </div>
+
+                <!-- Logout Button (hidden initially) -->
+                <button id="logout-btn" class="hidden w-full bg-red-500 text-white py-2 px-4 rounded-xl text-sm font-semibold hover:bg-red-600 transition-all duration-300 mt-4">
+                    Logout
+                </button>
+            </div>
+        </div>
+
+        <!-- Main Dashboard -->
+        <div id="dashboard" class="hidden min-h-screen bg-gray-50">
+            <!-- Header -->
+            <header class="gradient-bg text-white p-4 shadow-lg">
+                <div class="flex items-center justify-between">
+                    <div>
+                        <h1 class="text-2xl font-bold">SAARTHI</h1>
+                        <p id="welcome-text" class="text-blue-100">Welcome back!</p>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <button id="install-btn" class="bg-purple-500 hover:bg-purple-600 text-white px-4 py-2 rounded-lg transition-colors duration-300 hidden">
+                            📱 Install App
+                        </button>
+                        <button id="share-btn" class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg transition-colors duration-300">
+                            📤 Share
+                        </button>
+                        <div class="text-right">
+                            <div class="text-sm">Level <span id="user-level" class="font-bold text-2xl">1</span></div>
+                            <div class="text-xs">XP: <span id="user-xp">0</span></div>
+                        </div>
+                        <button id="student-logout" class="bg-red-500 hover:bg-red-600 text-white px-4 py-2 rounded-lg transition-colors duration-300">
+                            Logout
+                        </button>
+                    </div>
+                </div>
+                <!-- Progress Bar -->
+                <div class="mt-4">
+                    <div class="flex justify-between text-sm mb-1">
+                        <span>Progress to Level <span id="next-level">2</span></span>
+                        <span id="xp-progress">0/100</span>
+                    </div>
+                    <div class="w-full bg-white bg-opacity-20 rounded-full h-4">
+                        <div id="xp-bar" class="rainbow-progress h-4 rounded-full transition-all duration-500" style="width: 0%"></div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Navigation -->
+            <nav class="bg-white shadow-sm p-4">
+                <div class="flex space-x-4">
+                    <button class="nav-btn active" data-section="quests">🏆 Quests</button>
+                    <button class="nav-btn" data-section="games">🎮 Games</button>
+                    <button class="nav-btn" data-section="profile">👤 Profile</button>
+                    <button class="nav-btn" data-section="leaderboard">🏅 Leaderboard</button>
+                    <button class="nav-btn" data-section="ai-tutor">🤖 AI Tutor</button>
+                </div>
+            </nav>
+
+            <!-- Content Sections -->
+            <main class="p-4">
+                <!-- Quests Section -->
+                <div id="quests-section" class="section">
+                    <h2 class="text-2xl font-bold mb-6 text-gray-800">Available Quests</h2>
+                    <div id="quests-grid" class="grid gap-4">
+                        <!-- Quests will be dynamically loaded -->
+                    </div>
+                </div>
+
+                <!-- Games Section -->
+                <div id="games-section" class="section hidden">
+                    <h2 class="text-2xl font-bold mb-6 text-gray-800">🎮 Educational Games</h2>
+                    <div id="games-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- Games will be dynamically loaded -->
+                    </div>
+                </div>
+
+                <!-- Profile Section -->
+                <div id="profile-section" class="section hidden">
+                    <h2 class="text-2xl font-bold mb-6 text-gray-800">Your Profile</h2>
+                    <div class="bg-white rounded-xl p-6 shadow-lg">
+                        <div class="text-center mb-6">
+                            <div class="w-24 h-24 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full mx-auto mb-4 flex items-center justify-center text-4xl text-white">
+                                👨‍🎓
+                            </div>
+                            <h3 id="profile-name" class="text-xl font-bold">Student Name</h3>
+                            <p id="profile-school" class="text-gray-600">School Name</p>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4 mb-6">
+                            <div class="text-center p-4 bg-blue-50 rounded-lg">
+                                <div class="text-2xl font-bold text-blue-600" id="profile-level">1</div>
+                                <div class="text-sm text-gray-600">Level</div>
+                            </div>
+                            <div class="text-center p-4 bg-green-50 rounded-lg">
+                                <div class="text-2xl font-bold text-green-600" id="profile-xp">0</div>
+                                <div class="text-sm text-gray-600">Experience</div>
+                            </div>
+                        </div>
+                        <div class="mb-6">
+                            <h4 class="font-semibold mb-3">Achievements</h4>
+                            <div id="achievements" class="flex flex-wrap gap-2">
+                                <!-- Achievements will be loaded here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Leaderboard Section -->
+                <div id="leaderboard-section" class="section hidden">
+                    <h2 class="text-2xl font-bold mb-6 text-gray-800">School Leaderboard</h2>
+                    <div id="leaderboard" class="bg-white rounded-xl shadow-lg overflow-hidden">
+                        <!-- Leaderboard will be loaded here -->
+                    </div>
+                </div>
+
+                <!-- AI Tutor Section -->
+                <div id="ai-tutor-section" class="section hidden">
+                    <h2 class="text-2xl font-bold mb-6 text-gray-800">AI Learning Assistant</h2>
+                    <div class="bg-white rounded-xl shadow-lg p-6">
+                        <div id="ai-chat" class="h-96 overflow-y-auto mb-4 space-y-4">
+                            <div class="ai-bubble p-4 rounded-2xl">
+                                <div class="flex items-start space-x-3">
+                                    <div class="w-8 h-8 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full flex items-center justify-center text-white text-sm font-bold">AI</div>
+                                    <div>
+                                        <p class="text-gray-800">Hello! I'm your AI learning assistant. I can help you understand difficult concepts, provide hints for quizzes, and create engaging examples to make learning fun! What would you like to learn about today?</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex space-x-2">
+                            <input type="text" id="ai-input" placeholder="Ask me anything about your studies..." 
+                                   class="flex-1 p-3 border-2 border-gray-200 rounded-xl focus:border-blue-500 focus:outline-none">
+                            <button id="ai-send" class="bg-gradient-to-r from-blue-500 to-purple-600 text-white px-6 py-3 rounded-xl font-semibold hover:from-blue-600 hover:to-purple-700 transition-all duration-300">
+                                Send
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <!-- Parent Dashboard -->
+        <div id="parent-dashboard" class="hidden min-h-screen bg-gray-50">
+            <!-- Header -->
+            <header class="bg-gradient-to-r from-green-500 to-emerald-600 text-white p-4 shadow-lg">
+                <div class="flex items-center justify-between">
+                    <div>
+                        <h1 class="text-2xl font-bold">Parent Dashboard</h1>
+                        <p id="parent-welcome-text" class="text-green-100">Track your child's progress</p>
+                    </div>
+                    <button id="parent-logout" class="bg-red-500 hover:bg-red-600 text-white px-4 py-2 rounded-lg transition-colors duration-300">
+                        Logout
+                    </button>
+                </div>
+            </header>
+
+            <!-- Navigation -->
+            <nav class="bg-white shadow-sm p-4">
+                <div class="flex space-x-4">
+                    <button class="parent-nav-btn active" data-section="child-progress">📊 Progress</button>
+                    <button class="parent-nav-btn" data-section="child-achievements">🏆 Achievements</button>
+                    <button class="parent-nav-btn" data-section="learning-reports">📈 Reports</button>
+                    <button class="parent-nav-btn" data-section="parent-settings">⚙️ Settings</button>
+                </div>
+            </nav>
+
+            <!-- Content Sections -->
+            <main class="p-4">
+                <!-- Child Progress Section -->
+                <div id="child-progress-section" class="parent-section">
+                    <h2 class="text-2xl font-bold mb-6 text-gray-800">Your Child's Progress</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- Progress Cards will be dynamically loaded -->
+                        <div class="bg-white rounded-xl p-6 shadow-lg">
+                            <div class="text-center">
+                                <div class="text-4xl mb-2">📚</div>
+                                <h3 class="text-lg font-semibold text-gray-800">Current Level</h3>
+                                <div class="text-3xl font-bold text-blue-600" id="child-level">1</div>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-xl p-6 shadow-lg">
+                            <div class="text-center">
+                                <div class="text-4xl mb-2">⭐</div>
+                                <h3 class="text-lg font-semibold text-gray-800">Total XP</h3>
+                                <div class="text-3xl font-bold text-green-600" id="child-xp">0</div>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-xl p-6 shadow-lg">
+                            <div class="text-center">
+                                <div class="text-4xl mb-2">✅</div>
+                                <h3 class="text-lg font-semibold text-gray-800">Completed Missions</h3>
+                                <div class="text-3xl font-bold text-purple-600" id="child-completed">0</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Recent Activity -->
+                    <div class="mt-8">
+                        <h3 class="text-xl font-bold mb-4">Recent Activity</h3>
+                        <div id="recent-activity" class="bg-white rounded-xl shadow-lg p-6">
+                            <!-- Activity feed will be loaded here -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Child Achievements Section -->
+                <div id="child-achievements-section" class="parent-section hidden">
+                    <h2 class="text-2xl font-bold mb-6 text-gray-800">Achievements</h2>
+                    <div id="achievements-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                        <!-- Achievements will be loaded here -->
+                    </div>
+                </div>
+
+                <!-- Learning Reports Section -->
+                <div id="learning-reports-section" class="parent-section hidden">
+                    <h2 class="text-2xl font-bold mb-6 text-gray-800">Learning Reports</h2>
+                    <div class="bg-white rounded-xl shadow-lg p-6">
+                        <div id="learning-analytics">
+                            <!-- Analytics charts and data will be loaded here -->
+                            <div class="text-center text-gray-500 py-8">
+                                <div class="text-4xl mb-2">📊</div>
+                                <p>Detailed learning analytics coming soon!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Parent Settings Section -->
+                <div id="parent-settings-section" class="parent-section hidden">
+                    <h2 class="text-2xl font-bold mb-6 text-gray-800">Settings</h2>
+                    <div class="bg-white rounded-xl shadow-lg p-6">
+                        <div class="space-y-4">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Parent Name</label>
+                                <input type="text" id="parent-settings-name" class="w-full p-3 border border-gray-300 rounded-lg">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                                <input type="email" id="parent-settings-email" class="w-full p-3 border border-gray-300 rounded-lg">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Child's Name</label>
+                                <input type="text" id="parent-settings-child" class="w-full p-3 border border-gray-300 rounded-lg">
+                            </div>
+                            <button class="bg-green-500 text-white px-6 py-3 rounded-lg hover:bg-green-600 transition-colors duration-300">
+                                Save Settings
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <!-- Teacher Dashboard -->
+        <div id="teacher-dashboard" class="hidden min-h-screen bg-gray-50">
+            <!-- Header -->
+            <header class="bg-gradient-to-r from-purple-500 to-indigo-600 text-white p-4 shadow-lg">
+                <div class="flex items-center justify-between">
+                    <div>
+                        <h1 class="text-2xl font-bold">Teacher Dashboard</h1>
+                        <p id="teacher-welcome-text" class="text-purple-100">Manage your classroom</p>
+                    </div>
+                    <button id="teacher-logout" class="bg-red-500 hover:bg-red-600 text-white px-4 py-2 rounded-lg transition-colors duration-300">
+                        Logout
+                    </button>
+                </div>
+            </header>
+
+            <!-- Navigation -->
+            <nav class="bg-white shadow-sm p-4">
+                <div class="flex space-x-4">
+                    <button class="teacher-nav-btn active" data-section="class-overview">👥 Class Overview</button>
+                    <button class="teacher-nav-btn" data-section="student-progress">📊 Student Progress</button>
+                    <button class="teacher-nav-btn" data-section="assignments">📝 Assignments</button>
+                    <button class="teacher-nav-btn" data-section="analytics">📈 Analytics</button>
+                </div>
+            </nav>
+
+            <!-- Content Sections -->
+            <main class="p-4">
+                <!-- Class Overview Section -->
+                <div id="class-overview-section" class="teacher-section">
+                    <h2 class="text-2xl font-bold mb-6 text-gray-800">Class Overview</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+                        <div class="bg-white rounded-xl p-6 shadow-lg text-center">
+                            <div class="text-4xl mb-2">👥</div>
+                            <h3 class="text-lg font-semibold text-gray-800">Total Students</h3>
+                            <div class="text-3xl font-bold text-blue-600" id="total-students">0</div>
+                        </div>
+                        <div class="bg-white rounded-xl p-6 shadow-lg text-center">
+                            <div class="text-4xl mb-2">📚</div>
+                            <h3 class="text-lg font-semibold text-gray-800">Active Quests</h3>
+                            <div class="text-3xl font-bold text-green-600" id="active-quests">0</div>
+                        </div>
+                        <div class="bg-white rounded-xl p-6 shadow-lg text-center">
+                            <div class="text-4xl mb-2">⭐</div>
+                            <h3 class="text-lg font-semibold text-gray-800">Avg. Level</h3>
+                            <div class="text-3xl font-bold text-purple-600" id="avg-level">1</div>
+                        </div>
+                        <div class="bg-white rounded-xl p-6 shadow-lg text-center">
+                            <div class="text-4xl mb-2">🎯</div>
+                            <h3 class="text-lg font-semibold text-gray-800">Completion Rate</h3>
+                            <div class="text-3xl font-bold text-orange-600" id="completion-rate">0%</div>
+                        </div>
+                    </div>
+
+                    <!-- Class Leaderboard -->
+                    <div class="bg-white rounded-xl shadow-lg p-6">
+                        <h3 class="text-xl font-bold mb-4">Class Leaderboard</h3>
+                        <div id="class-leaderboard">
+                            <!-- Class leaderboard will be loaded here -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Student Progress Section -->
+                <div id="student-progress-section" class="teacher-section hidden">
+                    <h2 class="text-2xl font-bold mb-6 text-gray-800">Student Progress</h2>
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                        <div class="overflow-x-auto">
+                            <table class="w-full">
+                                <thead class="bg-gray-50">
+                                    <tr>
+                                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Student</th>
+                                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Level</th>
+                                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">XP</th>
+                                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Progress</th>
+                                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Last Active</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="students-table" class="bg-white divide-y divide-gray-200">
+                                    <!-- Student rows will be loaded here -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Assignments Section -->
+                <div id="assignments-section" class="teacher-section hidden">
+                    <h2 class="text-2xl font-bold mb-6 text-gray-800">Assignments & Quests</h2>
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                        <div class="bg-white rounded-xl shadow-lg p-6">
+                            <h3 class="text-lg font-semibold mb-4">Create New Assignment</h3>
+                            <div class="space-y-4">
+                                <input type="text" placeholder="Assignment Title" class="w-full p-3 border border-gray-300 rounded-lg">
+                                <textarea placeholder="Description" class="w-full p-3 border border-gray-300 rounded-lg h-24"></textarea>
+                                <select class="w-full p-3 border border-gray-300 rounded-lg">
+                                    <option>Select Quest</option>
+                                    <option>Math Adventures</option>
+                                    <option>Science Explorer</option>
+                                    <option>English Mastery</option>
+                                </select>
+                                <button class="w-full bg-purple-500 text-white py-3 rounded-lg hover:bg-purple-600 transition-colors duration-300">
+                                    Create Assignment
+                                </button>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-xl shadow-lg p-6">
+                            <h3 class="text-lg font-semibold mb-4">Active Assignments</h3>
+                            <div id="active-assignments">
+                                <!-- Active assignments will be loaded here -->
+                                <div class="text-center text-gray-500 py-4">
+                                    <div class="text-2xl mb-2">📝</div>
+                                    <p>No active assignments</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Analytics Section -->
+                <div id="analytics-section" class="teacher-section hidden">
+                    <h2 class="text-2xl font-bold mb-6 text-gray-800">Class Analytics</h2>
+                    <div class="bg-white rounded-xl shadow-lg p-6">
+                        <div id="class-analytics">
+                            <!-- Analytics charts and data will be loaded here -->
+                            <div class="text-center text-gray-500 py-8">
+                                <div class="text-4xl mb-2">📊</div>
+                                <p>Detailed class analytics coming soon!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <!-- Quest Detail Modal -->
+        <div id="quest-modal" class="hidden fixed inset-0 bg-black bg-opacity-50 z-50 flex items-center justify-center p-4">
+            <div class="bg-white rounded-2xl w-full max-w-2xl max-h-[90vh] overflow-y-auto">
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-4">
+                        <h2 id="quest-title" class="text-2xl font-bold text-gray-800">Quest Title</h2>
+                        <button id="close-quest" class="text-gray-500 hover:text-gray-700 text-2xl">&times;</button>
+                    </div>
+                    <p id="quest-description" class="text-gray-600 mb-6">Quest description</p>
+                    <div id="missions-list" class="space-y-3">
+                        <!-- Missions will be loaded here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mission Detail Modal -->
+        <div id="mission-modal" class="hidden fixed inset-0 bg-black bg-opacity-50 z-50 flex items-center justify-center p-4">
+            <div class="bg-white rounded-2xl w-full max-w-4xl max-h-[90vh] overflow-y-auto">
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-4">
+                        <h2 id="mission-title" class="text-2xl font-bold text-gray-800">Mission Title</h2>
+                        <button id="close-mission" class="text-gray-500 hover:text-gray-700 text-2xl">&times;</button>
+                    </div>
+                    <div id="mission-content" class="mb-6">
+                        <!-- Mission content will be loaded here -->
+                    </div>
+                    
+                    <!-- YouTube Video Section -->
+                    <div id="youtube-section" class="mb-6 hidden">
+                        <h3 class="text-2xl font-bold mb-4 text-center">
+                            <span class="emoji-bounce">📺</span> 
+                            <span class="rainbow">Learn with Fun Videos!</span>
+                        </h3>
+                        <div class="video-container mb-6">
+                            <div id="youtube-player" class="w-full aspect-video">
+                                <div class="video-placeholder h-full">
+                                    <div class="text-center text-white">
+                                        <div class="text-6xl mb-4 emoji-spin">🎬</div>
+                                        <h4 class="text-2xl font-bold mb-2">Ready to Learn?</h4>
+                                        <p class="text-lg mb-4">Click the button below to watch an amazing educational video!</p>
+                                        <div class="flex items-center justify-center space-x-2 text-yellow-300">
+                                            <span class="emoji-bounce">⭐</span>
+                                            <span class="emoji-bounce" style="animation-delay: 0.2s;">⭐</span>
+                                            <span class="emoji-bounce" style="animation-delay: 0.4s;">⭐</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <button id="watch-video-btn" class="fun-button w-full text-xl py-4 rounded-2xl font-bold">
+                            🎬 Watch Amazing Learning Video! 
+                            <span class="emoji-bounce ml-2">🚀</span>
+                        </button>
+                        <div class="mt-4 text-center">
+                            <p class="text-gray-600 text-sm">
+                                <span class="emoji-bounce">💡</span> 
+                                Pro tip: Watch the video first, then take the quiz to earn extra XP!
+                            </p>
+                        </div>
+                    </div>
+                    <div id="quiz-section" class="hidden">
+                        <h3 class="text-2xl font-bold mb-6 text-center">
+                            <span class="emoji-bounce">🧠</span> 
+                            <span class="rainbow">Fun Quiz Time!</span>
+                        </h3>
+                        <div id="quiz-question" class="mb-6 p-6 bg-gradient-to-r from-blue-100 to-purple-100 rounded-2xl border-4 border-blue-200 shadow-lg">
+                            <div class="text-center">
+                                <div class="text-3xl mb-3 emoji-bounce">❓</div>
+                                <p class="text-lg font-semibold text-gray-800"></p>
+                            </div>
+                        </div>
+                        <div id="quiz-options" class="space-y-3 mb-6"></div>
+                        <button id="submit-quiz" class="fun-button w-full text-xl py-4 rounded-2xl font-bold">
+                            <span class="emoji-bounce">🎯</span> 
+                            Submit My Answer! 
+                            <span class="emoji-bounce ml-2">🚀</span>
+                        </button>
+                        <div class="mt-4 text-center">
+                            <p class="text-gray-600 text-sm">
+                                <span class="emoji-bounce">💡</span> 
+                                Choose the best answer and earn XP points!
+                            </p>
+                        </div>
+                    </div>
+                    <div id="ai-tutor-hint" class="hidden mt-4 p-4 ai-bubble rounded-xl">
+                        <div class="flex items-start space-x-3">
+                            <div class="w-8 h-8 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full flex items-center justify-center text-white text-sm font-bold">AI</div>
+                            <div>
+                                <p class="text-gray-800" id="hint-text">Hint will appear here</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Share Modal -->
+        <div id="share-modal" class="hidden fixed inset-0 bg-black bg-opacity-50 z-50 flex items-center justify-center p-4">
+            <div class="bg-white rounded-2xl w-full max-w-md p-6">
+                <div class="flex justify-between items-center mb-4">
+                    <h2 class="text-2xl font-bold text-gray-800">Share SAARTHI</h2>
+                    <button id="close-share" class="text-gray-500 hover:text-gray-700 text-2xl">&times;</button>
+                </div>
+                <p class="text-gray-600 mb-6">Share this amazing learning platform with friends and family!</p>
+                
+                <!-- Deployment Notice -->
+                <div id="deployment-notice" class="hidden bg-yellow-50 border border-yellow-200 rounded-lg p-4 mb-6">
+                    <div class="flex items-start space-x-3">
+                        <div class="text-2xl">⚠️</div>
+                        <div>
+                            <h4 class="font-semibold text-yellow-800 mb-2">Deploy to Share!</h4>
+                            <p class="text-sm text-yellow-700 mb-3">To share this app with others, you need to deploy it online first.</p>
+                            <div class="space-y-2 text-sm">
+                                <p class="font-medium text-yellow-800">Quick Deploy Options:</p>
+                                <ul class="list-disc list-inside space-y-1 text-yellow-700">
+                                    <li><strong>GitHub Pages:</strong> Upload to GitHub and enable Pages</li>
+                                    <li><strong>Netlify:</strong> Drag & drop your folder</li>
+                                    <li><strong>Vercel:</strong> Connect your GitHub repo</li>
+                                    <li><strong>Firebase:</strong> Use Firebase Hosting</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Copy Link Section -->
+                <div class="mb-6">
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Share Link:</label>
+                    <div class="flex">
+                        <input type="text" id="share-url" readonly 
+                               class="flex-1 p-3 border border-gray-300 rounded-l-lg bg-gray-50 text-sm">
+                        <button id="copy-link" class="bg-blue-500 hover:bg-blue-600 text-white px-4 py-3 rounded-r-lg transition-colors duration-300">
+                            📋 Copy
+                        </button>
+                    </div>
+                    <p id="url-note" class="text-xs text-gray-500 mt-1 hidden">This URL will work once deployed online</p>
+                </div>
+
+                <!-- Social Sharing Buttons -->
+                <div class="grid grid-cols-2 gap-3">
+                    <button id="share-whatsapp" class="bg-green-500 hover:bg-green-600 text-white p-3 rounded-lg transition-colors duration-300 flex items-center justify-center space-x-2">
+                        <span>📱</span>
+                        <span>WhatsApp</span>
+                    </button>
+                    <button id="share-telegram" class="bg-blue-500 hover:bg-blue-600 text-white p-3 rounded-lg transition-colors duration-300 flex items-center justify-center space-x-2">
+                        <span>✈️</span>
+                        <span>Telegram</span>
+                    </button>
+                    <button id="share-facebook" class="bg-blue-600 hover:bg-blue-700 text-white p-3 rounded-lg transition-colors duration-300 flex items-center justify-center space-x-2">
+                        <span>📘</span>
+                        <span>Facebook</span>
+                    </button>
+                    <button id="share-twitter" class="bg-sky-500 hover:bg-sky-600 text-white p-3 rounded-lg transition-colors duration-300 flex items-center justify-center space-x-2">
+                        <span>🐦</span>
+                        <span>Twitter</span>
+                    </button>
+                </div>
+
+                <!-- Share Message -->
+                <div class="mt-6">
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Custom Message:</label>
+                    <textarea id="share-message" rows="3" 
+                              class="w-full p-3 border border-gray-300 rounded-lg text-sm"
+                              placeholder="Check out this amazing learning platform for kids! 🎓✨">Check out SAARTHI! 🎓 An amazing AI-powered learning platform with interactive lessons, YouTube videos, and quizzes. Perfect for students, parents, and teachers! ✨</textarea>
+                </div>
+            </div>
+        </div>
+
+        <!-- Game Modal -->
+        <div id="game-modal" class="hidden fixed inset-0 bg-black bg-opacity-50 z-50 flex items-center justify-center p-4">
+            <div class="bg-white rounded-2xl w-full max-w-4xl max-h-[90vh] overflow-y-auto">
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-4">
+                        <h2 id="game-title" class="text-2xl font-bold text-gray-800">Game Title</h2>
+                        <button id="close-game" class="text-gray-500 hover:text-gray-700 text-2xl">&times;</button>
+                    </div>
+                    <div id="game-content" class="mb-6">
+                        <!-- Game content will be loaded here -->
+                    </div>
+                    <div id="game-controls" class="flex justify-between items-center">
+                        <div id="game-score" class="text-lg font-semibold text-gray-700">Score: <span id="score-value">0</span></div>
+                        <div class="flex space-x-2">
+                            <button id="game-restart" class="bg-yellow-500 hover:bg-yellow-600 text-white px-4 py-2 rounded-lg transition-colors duration-300">
+                                🔄 Restart
+                            </button>
+                            <button id="game-submit" class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg transition-colors duration-300">
+                                ✅ Submit Score
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Global state
+        let currentUser = null;
+        let currentQuest = null;
+        let currentMission = null;
+        let currentUserRole = 'student'; // student, parent, teacher
+        let userProgress = {
+            level: 1,
+            xp: 0,
+            completedMissions: [],
+            achievements: [],
+            school: '',
+            name: '',
+            email: '',
+            role: 'student'
+        };
+        
+        // Sample data for demo
+        const sampleStudents = [
+            { name: 'Alex Johnson', school: 'Rural Elementary', level: 5, xp: 450, email: 'alex@example.com', lastActive: '2 hours ago' },
+            { name: 'Emma Wilson', school: 'Rural Elementary', level: 3, xp: 280, email: 'emma@example.com', lastActive: '1 day ago' },
+            { name: 'Sam Brown', school: 'Rural Elementary', level: 4, xp: 320, email: 'sam@example.com', lastActive: '3 hours ago' },
+            { name: 'Maya Patel', school: 'Rural Elementary', level: 2, xp: 150, email: 'maya@example.com', lastActive: '5 hours ago' }
+        ];
+
+        // Educational Games
+        const games = [
+            {
+                id: 'math-adventure',
+                title: '🔢 Math Adventure',
+                description: 'Help the hero solve math problems to save the kingdom!',
+                icon: '⚔️',
+                color: 'math-gradient',
+                category: 'math',
+                xp: 50,
+                gameType: 'mathAdventure'
+            },
+            {
+                id: 'word-builder',
+                title: '📝 Word Builder',
+                description: 'Build words from letters and learn vocabulary!',
+                icon: '🧩',
+                color: 'english-gradient',
+                category: 'english',
+                xp: 40,
+                gameType: 'wordBuilder'
+            },
+            {
+                id: 'memory-planets',
+                title: '🪐 Memory Planets',
+                description: 'Match planets and learn about our solar system!',
+                icon: '🌌',
+                color: 'science-gradient',
+                category: 'science',
+                xp: 45,
+                gameType: 'memoryPlanets'
+            },
+            {
+                id: 'number-race',
+                title: '🏃 Number Race',
+                description: 'Race against time to solve math problems!',
+                icon: '🏁',
+                color: 'math-gradient',
+                category: 'math',
+                xp: 60,
+                gameType: 'numberRace'
+            },
+            {
+                id: 'story-creator',
+                title: '📚 Story Creator',
+                description: 'Create amazing stories by choosing the right words!',
+                icon: '✨',
+                color: 'english-gradient',
+                category: 'english',
+                xp: 55,
+                gameType: 'storyCreator'
+            },
+            {
+                id: 'animal-guess',
+                title: '🐾 Animal Guess',
+                description: 'Guess the animal from clues and learn about habitats!',
+                icon: '🎯',
+                color: 'science-gradient',
+                category: 'science',
+                xp: 35,
+                gameType: 'animalGuess'
+            }
+        ];
+
+        // Game state
+        let currentGame = null;
+        let gameScore = 0;
+        let gameTime = 0;
+        let gameTimer = null;
+
+        // Initialize Firebase
+        const app = firebase.initializeApp(__firebase_config);
+        const db = firebase.firestore();
+        const auth = firebase.auth();
+
+        // Knowledge base for offline AI tutor
+        const knowledgeBase = {
+            math: {
+                addition: {
+                    explanation: "Addition is combining two or more numbers to find their total. Think of it like counting all your toys together!",
+                    examples: ["2 + 3 = 5 (two apples plus three apples equals five apples)", "10 + 15 = 25 (ten fingers plus fifteen toes equals twenty-five digits)"],
+                    hints: ["Start with the larger number and count up", "Use your fingers to help count", "Break big numbers into smaller parts"]
+                },
+                multiplication: {
+                    explanation: "Multiplication is repeated addition. It's like adding the same number multiple times!",
+                    examples: ["3 × 4 = 12 (three groups of four equals twelve)", "5 × 2 = 10 (five times two equals ten)"],
+                    hints: ["Think of groups or rows", "Use the times table", "Start with easier numbers"]
+                },
+                fractions: {
+                    explanation: "Fractions show parts of a whole. The top number (numerator) shows how many parts you have, and the bottom number (denominator) shows how many equal parts the whole is divided into.",
+                    examples: ["1/2 means one out of two equal parts", "3/4 means three out of four equal parts"],
+                    hints: ["Draw a circle and divide it", "Think of pizza slices", "The bigger the denominator, the smaller each part"]
+                }
+            },
+            science: {
+                gravity: {
+                    explanation: "Gravity is the invisible force that pulls objects toward each other. On Earth, it pulls everything toward the ground!",
+                    examples: ["When you drop a ball, gravity pulls it down", "The Moon stays near Earth because of gravity"],
+                    hints: ["Everything falls at the same speed", "Gravity is stronger on bigger objects", "You can't see gravity, but you can feel it"]
+                },
+                photosynthesis: {
+                    explanation: "Photosynthesis is how plants make their own food using sunlight, water, and carbon dioxide. It's like a kitchen in every leaf!",
+                    examples: ["Leaves are like solar panels", "Plants give us oxygen as a bonus"],
+                    hints: ["Think of plants as little factories", "They need sunlight to work", "The process happens in the leaves"]
+                }
+            }
+        };
+
+        // Enhanced quests and missions with real YouTube links
+        const quests = [
+            {
+                id: 'math-adventures',
+                title: '🔢 Math Magic Adventures',
+                description: 'Master the art of multiplication through exciting adventures!',
+                icon: '🔢',
+                color: 'math-gradient',
+                level: 1,
+                missions: [
+                    {
+                        id: 'mult-basics',
+                        title: 'Multiplication Basics',
+                        content: 'Learn what multiplication means and how to use it!',
+                        type: 'lesson',
+                        xp: 50,
+                        youtubeLink: 'https://www.youtube.com/watch?v=0sBqVKQvjXU', // Khan Academy Multiplication Basics
+                        quiz: {
+                            question: 'What does 3 × 4 equal?',
+                            options: ['7', '12', '9', '15'],
+                            correct: 1,
+                            explanation: '3 × 4 means 3 groups of 4, which equals 12!'
+                        }
+                    },
+                    {
+                        id: 'mult-practice',
+                        title: 'Practice Makes Perfect',
+                        content: 'Practice multiplication with fun examples!',
+                        type: 'lesson',
+                        xp: 75,
+                        youtubeLink: 'https://www.youtube.com/watch?v=8VrP5QJjJhM', // Math Antics - Multi-Digit Multiplication
+                        quiz: {
+                            question: 'What does 5 × 6 equal?',
+                            options: ['25', '30', '35', '40'],
+                            correct: 1,
+                            explanation: '5 × 6 means 5 groups of 6, which equals 30!'
+                        }
+                    },
+                    {
+                        id: 'times-tables',
+                        title: 'Times Tables Master',
+                        content: 'Master your times tables from 1 to 12!',
+                        type: 'lesson',
+                        xp: 100,
+                        youtubeLink: 'https://www.youtube.com/watch?v=u3X6i6i_VGw', // Times Tables Song
+                        quiz: {
+                            question: 'What does 7 × 8 equal?',
+                            options: ['54', '56', '58', '60'],
+                            correct: 1,
+                            explanation: '7 × 8 equals 56! Remember: 7 × 8 = 56!'
+                        }
+                    },
+                    {
+                        id: 'addition-fun',
+                        title: 'Addition Fun Time',
+                        content: 'Learn addition with fun stories and examples!',
+                        type: 'lesson',
+                        xp: 60,
+                        youtubeLink: 'https://www.youtube.com/watch?v=Fe8u2I3vmHU', // Numberblocks Addition
+                        quiz: {
+                            question: 'What does 15 + 7 equal?',
+                            options: ['21', '22', '23', '24'],
+                            correct: 1,
+                            explanation: '15 + 7 = 22! Great job counting!'
+                        }
+                    }
+                ]
+            },
+            {
+                id: 'science-explorer',
+                title: '🔬 Science Explorer',
+                description: 'Discover the wonders of science through hands-on experiments!',
+                icon: '🔬',
+                color: 'science-gradient',
+                level: 1,
+                missions: [
+                    {
+                        id: 'gravity-quest',
+                        title: 'The Mystery of Gravity',
+                        content: 'Learn about the invisible force that keeps us on the ground!',
+                        type: 'lesson',
+                        xp: 60,
+                        youtubeLink: 'https://www.youtube.com/watch?v=Lmwh1UZPPB8', // SciShow Kids - Gravity
+                        quiz: {
+                            question: 'What does gravity do?',
+                            options: ['Pushes objects up', 'Pulls objects down', 'Makes objects spin', 'Changes colors'],
+                            correct: 1,
+                            explanation: 'Gravity pulls objects toward each other, especially toward the center of Earth!'
+                        }
+                    },
+                    {
+                        id: 'photosynthesis',
+                        title: 'Plant Power',
+                        content: 'Discover how plants make their own food using sunlight!',
+                        type: 'lesson',
+                        xp: 80,
+                        youtubeLink: 'https://www.youtube.com/watch?v=uixA8ZXx0KU', // Photosynthesis Explained
+                        quiz: {
+                            question: 'What do plants need for photosynthesis?',
+                            options: ['Only water', 'Only sunlight', 'Sunlight, water, and carbon dioxide', 'Only carbon dioxide'],
+                            correct: 2,
+                            explanation: 'Plants need sunlight, water, and carbon dioxide to make their own food through photosynthesis!'
+                        }
+                    },
+                    {
+                        id: 'water-cycle',
+                        title: 'The Amazing Water Cycle',
+                        content: 'Follow water as it travels through the Earth!',
+                        type: 'lesson',
+                        xp: 70,
+                        youtubeLink: 'https://www.youtube.com/watch?v=iohKd5FWZOE', // Water Cycle Song
+                        quiz: {
+                            question: 'What happens to water when it evaporates?',
+                            options: ['It becomes ice', 'It becomes water vapor', 'It disappears', 'It becomes rain'],
+                            correct: 1,
+                            explanation: 'When water evaporates, it becomes water vapor (gas) and rises into the sky!'
+                        }
+                    },
+                    {
+                        id: 'animals-habitats',
+                        title: 'Amazing Animals & Habitats',
+                        content: 'Learn about different animals and where they live!',
+                        type: 'lesson',
+                        xp: 65,
+                        youtubeLink: 'https://www.youtube.com/watch?v=H_CSl5HrD8A', // Animal Habitats
+                        quiz: {
+                            question: 'Where do polar bears live?',
+                            options: ['Desert', 'Arctic', 'Rainforest', 'Ocean'],
+                            correct: 1,
+                            explanation: 'Polar bears live in the Arctic where it\'s very cold!'
+                        }
+                    }
+                ]
+            },
+            {
+                id: 'english-mastery',
+                title: '📚 English Mastery',
+                description: 'Build your English skills with grammar, vocabulary, and reading!',
+                icon: '📚',
+                color: 'english-gradient',
+                level: 2,
+                missions: [
+                    {
+                        id: 'parts-of-speech',
+                        title: 'Parts of Speech Adventure',
+                        content: 'Learn about nouns, verbs, adjectives, and more!',
+                        type: 'lesson',
+                        xp: 60,
+                        youtubeLink: 'https://www.youtube.com/watch?v=5fj0bn5s4cQ', // Parts of Speech Song
+                        quiz: {
+                            question: 'What is a noun?',
+                            options: ['An action word', 'A describing word', 'A person, place, or thing', 'A connecting word'],
+                            correct: 2,
+                            explanation: 'A noun is a person, place, or thing! Examples: dog, school, happiness.'
+                        }
+                    },
+                    {
+                        id: 'storytelling',
+                        title: 'Creative Storytelling',
+                        content: 'Learn to tell amazing stories with characters and plots!',
+                        type: 'lesson',
+                        xp: 80,
+                        youtubeLink: 'https://www.youtube.com/watch?v=WwX8bWfB3pE', // Story Elements
+                        quiz: {
+                            question: 'What are the main parts of a story?',
+                            options: ['Only characters', 'Beginning, middle, and end', 'Only setting', 'Only plot'],
+                            correct: 1,
+                            explanation: 'A good story has a beginning, middle, and end, plus characters, setting, and plot!'
+                        }
+                    },
+                    {
+                        id: 'rhyming-words',
+                        title: 'Fun with Rhyming Words',
+                        content: 'Learn about rhyming words and create fun poems!',
+                        type: 'lesson',
+                        xp: 55,
+                        youtubeLink: 'https://www.youtube.com/watch?v=RVph5rjhBwI', // Rhyming Words Song
+                        quiz: {
+                            question: 'Which word rhymes with "cat"?',
+                            options: ['Dog', 'Hat', 'Bird', 'Fish'],
+                            correct: 1,
+                            explanation: 'Hat rhymes with cat! Both words end with the same sound: -at.'
+                        }
+                    }
+                ]
+            },
+            {
+                id: 'history-heroes',
+                title: '🏛️ History Heroes',
+                description: 'Meet amazing people from history and learn from their stories!',
+                icon: '🏛️',
+                color: 'history-gradient',
+                level: 3,
+                missions: [
+                    {
+                        id: 'ancient-civilizations',
+                        title: 'Ancient Civilizations',
+                        content: 'Discover the wonders of ancient Egypt, Greece, and Rome!',
+                        type: 'lesson',
+                        xp: 70,
+                        youtubeLink: 'https://www.youtube.com/watch?v=0tY8z8c7J6A', // Ancient Civilizations
+                        quiz: {
+                            question: 'Which ancient civilization built the pyramids?',
+                            options: ['Ancient Greece', 'Ancient Rome', 'Ancient Egypt', 'Ancient China'],
+                            correct: 2,
+                            explanation: 'The ancient Egyptians built the amazing pyramids as tombs for their pharaohs!'
+                        }
+                    },
+                    {
+                        id: 'inventors',
+                        title: 'Great Inventors',
+                        content: 'Learn about inventors who changed the world!',
+                        type: 'lesson',
+                        xp: 80,
+                        youtubeLink: 'https://www.youtube.com/watch?v=6FgP8jO4pI8', // Famous Inventors
+                        quiz: {
+                            question: 'Who invented the light bulb?',
+                            options: ['Alexander Graham Bell', 'Thomas Edison', 'Albert Einstein', 'Henry Ford'],
+                            correct: 1,
+                            explanation: 'Thomas Edison invented the light bulb and many other amazing things!'
+                        }
+                    },
+                    {
+                        id: 'explorers',
+                        title: 'Famous Explorers',
+                        content: 'Learn about brave explorers who discovered new lands!',
+                        type: 'lesson',
+                        xp: 75,
+                        youtubeLink: 'https://www.youtube.com/watch?v=9u5T0c7z0eI', // Famous Explorers
+                        quiz: {
+                            question: 'Who discovered America?',
+                            options: ['Christopher Columbus', 'Marco Polo', 'Vasco da Gama', 'Ferdinand Magellan'],
+                            correct: 0,
+                            explanation: 'Christopher Columbus discovered America in 1492!'
+                        }
+                    }
+                ]
+            },
+            {
+                id: 'geography-explorer',
+                title: '🌍 Geography Explorer',
+                description: 'Explore the world, its countries, and amazing places!',
+                icon: '🌍',
+                color: 'geography-gradient',
+                level: 2,
+                missions: [
+                    {
+                        id: 'continents',
+                        title: 'Seven Continents',
+                        content: 'Learn about all seven continents of the world!',
+                        type: 'lesson',
+                        xp: 60,
+                        youtubeLink: 'https://www.youtube.com/watch?v=K6DSMZ8b3LE', // Seven Continents Song
+                        quiz: {
+                            question: 'How many continents are there?',
+                            options: ['5', '6', '7', '8'],
+                            correct: 2,
+                            explanation: 'There are 7 continents: Asia, Africa, North America, South America, Antarctica, Europe, and Australia!'
+                        }
+                    },
+                    {
+                        id: 'oceans',
+                        title: 'Ocean Adventures',
+                        content: 'Dive deep into the five oceans of the world!',
+                        type: 'lesson',
+                        xp: 70,
+                        youtubeLink: 'https://www.youtube.com/watch?v=U93QRMcQU5Y', // Five Oceans Song
+                        quiz: {
+                            question: 'Which is the largest ocean?',
+                            options: ['Atlantic Ocean', 'Pacific Ocean', 'Indian Ocean', 'Arctic Ocean'],
+                            correct: 1,
+                            explanation: 'The Pacific Ocean is the largest ocean, covering more than 30% of Earth!'
+                        }
+                    },
+                    {
+                        id: 'countries-flags',
+                        title: 'Countries and Flags',
+                        content: 'Learn about different countries and their flags!',
+                        type: 'lesson',
+                        xp: 65,
+                        youtubeLink: 'https://www.youtube.com/watch?v=2nSd4QmUuF8', // Countries and Flags
+                        quiz: {
+                            question: 'What country has a flag with red and white stripes?',
+                            options: ['Canada', 'United States', 'United Kingdom', 'France'],
+                            correct: 1,
+                            explanation: 'The United States flag has red and white stripes with stars!'
+                        }
+                    }
+                ]
+            },
+            {
+                id: 'art-creativity',
+                title: '🎨 Art & Creativity',
+                description: 'Express yourself through art, music, and creative activities!',
+                icon: '🎨',
+                color: 'art-gradient',
+                level: 1,
+                missions: [
+                    {
+                        id: 'color-theory',
+                        title: 'Color Magic',
+                        content: 'Learn about primary, secondary, and complementary colors!',
+                        type: 'lesson',
+                        xp: 50,
+                        youtubeLink: 'https://www.youtube.com/watch?v=Qhaz36TZG5Y', // Color Theory for Kids
+                        quiz: {
+                            question: 'What are the three primary colors?',
+                            options: ['Red, Yellow, Blue', 'Red, Green, Blue', 'Orange, Purple, Green', 'Pink, Brown, Gray'],
+                            correct: 0,
+                            explanation: 'The three primary colors are Red, Yellow, and Blue! All other colors are made from these.'
+                        }
+                    },
+                    {
+                        id: 'music-basics',
+                        title: 'Musical Notes',
+                        content: 'Learn about rhythm, melody, and musical instruments!',
+                        type: 'lesson',
+                        xp: 60,
+                        youtubeLink: 'https://www.youtube.com/watch?v=3yMndXcfjGo', // Musical Notes for Kids
+                        quiz: {
+                            question: 'How many beats does a whole note get?',
+                            options: ['1 beat', '2 beats', '3 beats', '4 beats'],
+                            correct: 3,
+                            explanation: 'A whole note gets 4 beats! It\'s the longest note in music.'
+                        }
+                    },
+                    {
+                        id: 'drawing-basics',
+                        title: 'Drawing Fun',
+                        content: 'Learn basic drawing techniques and create amazing art!',
+                        type: 'lesson',
+                        xp: 55,
+                        youtubeLink: 'https://www.youtube.com/watch?v=1Lh6ZvJ9JXk', // How to Draw for Kids
+                        quiz: {
+                            question: 'What do you need to start drawing?',
+                            options: ['Only paper', 'Paper and pencil', 'Only computer', 'Only paint'],
+                            correct: 1,
+                            explanation: 'You need paper and a pencil to start drawing! Simple tools can create amazing art.'
+                        }
+                    }
+                ]
+            }
+        ];
+
+        // Initialize app
+        function initApp() {
+            showSplashScreen();
+            setTimeout(() => {
+                hideSplashScreen();
+                checkUserAuth();
+                initializePWA();
+            }, 2000);
+        }
+
+        // PWA Installation
+        let deferredPrompt;
+        let isInstalled = false;
+
+        function initializePWA() {
+            // Register service worker
+            if ('serviceWorker' in navigator) {
+                navigator.serviceWorker.register('/sw.js')
+                    .then(registration => {
+                        console.log('SW registered: ', registration);
+                    })
+                    .catch(registrationError => {
+                        console.log('SW registration failed: ', registrationError);
+                    });
+            }
+
+            // Handle install prompt
+            window.addEventListener('beforeinstallprompt', (e) => {
+                console.log('PWA install prompt triggered');
+                e.preventDefault();
+                deferredPrompt = e;
+                showInstallButton();
+            });
+
+            // Handle app installed
+            window.addEventListener('appinstalled', (evt) => {
+                console.log('PWA was installed');
+                isInstalled = true;
+                hideInstallButton();
+                showNotification('App installed successfully! 🎉', 'success');
+            });
+
+            // Check if app is already installed
+            if (window.matchMedia('(display-mode: standalone)').matches) {
+                isInstalled = true;
+                hideInstallButton();
+            }
+        }
+
+        function showInstallButton() {
+            if (!isInstalled) {
+                document.getElementById('install-btn').classList.remove('hidden');
+            }
+        }
+
+        function hideInstallButton() {
+            document.getElementById('install-btn').classList.add('hidden');
+        }
+
+        async function installApp() {
+            if (deferredPrompt) {
+                deferredPrompt.prompt();
+                const { outcome } = await deferredPrompt.userChoice;
+                console.log(`User response to the install prompt: ${outcome}`);
+                deferredPrompt = null;
+                
+                if (outcome === 'accepted') {
+                    showNotification('Installing SAARTHI app... 📱', 'info');
+                } else {
+                    showNotification('Installation cancelled', 'info');
+                }
+            }
+        }
+
+        function showSplashScreen() {
+            const loadingBar = document.getElementById('loading-bar');
+            let progress = 0;
+            const interval = setInterval(() => {
+                progress += 2;
+                loadingBar.style.width = progress + '%';
+                if (progress >= 100) {
+                    clearInterval(interval);
+                }
+            }, 30);
+        }
+
+        function hideSplashScreen() {
+            document.getElementById('splash-screen').classList.add('hidden');
+            document.getElementById('login-screen').classList.remove('hidden');
+        }
+
+        function checkUserAuth() {
+            // For demo purposes, we'll simulate a user session
+            const savedUser = localStorage.getItem('eduQuestUser');
+            if (savedUser) {
+                currentUser = JSON.parse(savedUser);
+                userProgress = { ...userProgress, ...currentUser };
+                currentUserRole = currentUser.role || 'student';
+                showAppropriateDashboard();
+            }
+        }
+        
+        function showAppropriateDashboard() {
+            switch(currentUserRole) {
+                case 'student':
+                    showDashboard();
+                    break;
+                case 'parent':
+                    showParentDashboard();
+                    break;
+                case 'teacher':
+                    showTeacherDashboard();
+                    break;
+                default:
+                    showDashboard();
+            }
+        }
+        
+        function showParentDashboard() {
+            document.getElementById('login-screen').classList.add('hidden');
+            document.getElementById('parent-dashboard').classList.remove('hidden');
+            updateParentInterface();
+            loadChildProgress();
+        }
+        
+        function showTeacherDashboard() {
+            document.getElementById('login-screen').classList.add('hidden');
+            document.getElementById('teacher-dashboard').classList.remove('hidden');
+            updateTeacherInterface();
+            loadClassData();
+        }
+
+        function showDashboard() {
+            document.getElementById('login-screen').classList.add('hidden');
+            document.getElementById('dashboard').classList.remove('hidden');
+            updateUserInterface();
+            loadQuests();
+            loadGames();
+            loadLeaderboard();
+        }
+
+        function updateUserInterface() {
+            document.getElementById('welcome-text').textContent = `Welcome back, ${userProgress.name}!`;
+            document.getElementById('user-level').textContent = userProgress.level;
+            document.getElementById('user-xp').textContent = userProgress.xp;
+            document.getElementById('next-level').textContent = userProgress.level + 1;
+            
+            const xpNeeded = userProgress.level * 100;
+            const xpProgress = userProgress.xp % 100;
+            document.getElementById('xp-progress').textContent = `${xpProgress}/${xpNeeded}`;
+            document.getElementById('xp-bar').style.width = `${(xpProgress / xpNeeded) * 100}%`;
+
+            // Update profile section
+            document.getElementById('profile-name').textContent = userProgress.name;
+            document.getElementById('profile-school').textContent = userProgress.school;
+            document.getElementById('profile-level').textContent = userProgress.level;
+            document.getElementById('profile-xp').textContent = userProgress.xp;
+        }
+
+        function loadQuests() {
+            const questsGrid = document.getElementById('quests-grid');
+            questsGrid.innerHTML = '';
+
+            quests.forEach(quest => {
+                const questCard = document.createElement('div');
+                questCard.className = `${quest.color} enhanced-card text-white p-6 cursor-pointer hover:scale-105 transition-all duration-300`;
+                questCard.innerHTML = `
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="text-5xl emoji-bounce">${quest.icon}</div>
+                        <div class="text-sm bg-white bg-opacity-30 px-4 py-2 rounded-full font-semibold shadow-lg">
+                            <span class="emoji-bounce">⭐</span> ${quest.missions.length} missions
+                        </div>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">${quest.title}</h3>
+                    <p class="text-sm opacity-95 mb-4">${quest.description}</p>
+                    <div class="flex items-center justify-between">
+                        <div class="text-sm bg-white bg-opacity-20 px-3 py-1 rounded-full">
+                            Level ${quest.level}
+                        </div>
+                        <div class="flex items-center space-x-1">
+                            <span class="emoji-bounce">🚀</span>
+                            <span class="text-sm font-semibold">Start Learning!</span>
+                        </div>
+                    </div>
+                `;
+                questCard.onclick = () => openQuest(quest);
+                questsGrid.appendChild(questCard);
+            });
+        }
+
+        function loadGames() {
+            const gamesGrid = document.getElementById('games-grid');
+            gamesGrid.innerHTML = '';
+
+            games.forEach(game => {
+                const gameCard = document.createElement('div');
+                gameCard.className = `${game.color} enhanced-card text-white p-6 cursor-pointer hover:scale-105 transition-all duration-300`;
+                gameCard.innerHTML = `
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="text-5xl emoji-bounce">${game.icon}</div>
+                        <div class="text-sm bg-white bg-opacity-30 px-4 py-2 rounded-full font-semibold shadow-lg">
+                            <span class="emoji-bounce">🎯</span> +${game.xp} XP
+                        </div>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">${game.title}</h3>
+                    <p class="text-sm opacity-95 mb-4">${game.description}</p>
+                    <div class="flex items-center justify-between">
+                        <div class="text-sm bg-white bg-opacity-20 px-3 py-1 rounded-full">
+                            ${game.category.toUpperCase()}
+                        </div>
+                        <div class="flex items-center space-x-1">
+                            <span class="emoji-bounce">🎮</span>
+                            <span class="text-sm font-semibold">Play Now!</span>
+                        </div>
+                    </div>
+                `;
+                gameCard.onclick = () => openGame(game);
+                gamesGrid.appendChild(gameCard);
+            });
+        }
+
+        function openQuest(quest) {
+            currentQuest = quest;
+            document.getElementById('quest-title').textContent = quest.title;
+            document.getElementById('quest-description').textContent = quest.description;
+            
+            const missionsList = document.getElementById('missions-list');
+            missionsList.innerHTML = '';
+            
+            quest.missions.forEach((mission, index) => {
+                const isCompleted = userProgress.completedMissions.includes(mission.id);
+                const missionCard = document.createElement('div');
+                missionCard.className = `mission-card enhanced-card text-white p-5 cursor-pointer hover:scale-105 transition-all duration-300 ${isCompleted ? 'opacity-75' : ''}`;
+                missionCard.innerHTML = `
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="flex items-center space-x-3">
+                            <div class="text-3xl emoji-bounce">${isCompleted ? '✅' : '🎯'}</div>
+                            <div>
+                                <h4 class="font-bold text-lg">${mission.title}</h4>
+                                <p class="text-sm opacity-90">${mission.content}</p>
+                            </div>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-lg font-bold rainbow">+${mission.xp} XP</div>
+                            ${isCompleted ? '<div class="text-green-300 font-semibold">✓ Completed!</div>' : '<div class="text-yellow-300 font-semibold">Ready to Learn!</div>'}
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-2">
+                            <span class="emoji-bounce">📺</span>
+                            <span class="text-sm">Video Available</span>
+                        </div>
+                        <div class="flex items-center space-x-1">
+                            <span class="emoji-bounce">🚀</span>
+                            <span class="text-sm font-semibold">Start Mission</span>
+                        </div>
+                    </div>
+                `;
+                missionCard.onclick = () => openMission(mission);
+                missionsList.appendChild(missionCard);
+            });
+            
+            document.getElementById('quest-modal').classList.remove('hidden');
+        }
+
+        function openMission(mission) {
+            currentMission = mission;
+            document.getElementById('mission-title').textContent = mission.title;
+            
+            const missionContent = document.getElementById('mission-content');
+            missionContent.innerHTML = `
+                <div class="mb-6">
+                    <p class="text-gray-700 text-lg mb-4">${mission.content}</p>
+                    <div class="bg-blue-50 p-4 rounded-xl">
+                        <h4 class="font-semibold mb-2">Learning Objective:</h4>
+                        <p class="text-gray-700">Master the concept and complete the quiz to earn ${mission.xp} XP!</p>
+                    </div>
+                </div>
+            `;
+            
+            // Show YouTube section if video link exists
+            const youtubeSection = document.getElementById('youtube-section');
+            if (mission.youtubeLink) {
+                youtubeSection.classList.remove('hidden');
+                // Store the video ID for later use
+                currentMission.videoId = extractVideoId(mission.youtubeLink);
+            } else {
+                youtubeSection.classList.add('hidden');
+            }
+            
+            // Show quiz section
+            document.getElementById('quiz-section').classList.remove('hidden');
+            loadQuiz(mission.quiz);
+            
+            document.getElementById('mission-modal').classList.remove('hidden');
+        }
+        
+        function extractVideoId(url) {
+            const regExp = /^.*(youtu.be\/|v\/|u\/\w\/|embed\/|watch\?v=|&v=)([^#&?]*).*/;
+            const match = url.match(regExp);
+            return (match && match[2].length === 11) ? match[2] : null;
+        }
+        
+        function embedYouTubeVideo(videoId) {
+            const playerDiv = document.getElementById('youtube-player');
+            playerDiv.innerHTML = `
+                <iframe 
+                    width="100%" 
+                    height="100%" 
+                    src="https://www.youtube.com/embed/${videoId}?autoplay=1" 
+                    title="YouTube video player" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    allowfullscreen>
+                </iframe>
+            `;
+        }
+
+        function loadQuiz(quiz) {
+            document.querySelector('#quiz-question p').textContent = quiz.question;
+            
+            const optionsContainer = document.getElementById('quiz-options');
+            optionsContainer.innerHTML = '';
+            
+            quiz.options.forEach((option, index) => {
+                const optionButton = document.createElement('button');
+                optionButton.className = 'w-full p-4 text-left border-3 border-gray-200 rounded-2xl hover:border-blue-500 transition-all duration-300 bg-white shadow-md hover:shadow-lg hover:scale-105 font-semibold text-gray-800';
+                optionButton.innerHTML = `
+                    <div class="flex items-center space-x-3">
+                        <div class="w-8 h-8 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full flex items-center justify-center text-white font-bold">
+                            ${String.fromCharCode(65 + index)}
+                        </div>
+                        <span class="text-lg">${option}</span>
+                    </div>
+                `;
+                optionButton.onclick = () => selectAnswer(index, quiz);
+                optionsContainer.appendChild(optionButton);
+            });
+        }
+
+        function selectAnswer(selectedIndex, quiz) {
+            const options = document.querySelectorAll('#quiz-options button');
+            options.forEach((option, index) => {
+                option.classList.remove('border-green-500', 'bg-green-100', 'shadow-lg');
+                option.classList.add('border-gray-200', 'bg-white');
+                if (index === selectedIndex) {
+                    option.classList.remove('border-gray-200', 'bg-white');
+                    option.classList.add('border-green-500', 'bg-green-100', 'shadow-lg');
+                }
+            });
+            
+            // Store selected answer
+            currentMission.selectedAnswer = selectedIndex;
+        }
+
+        function submitQuiz() {
+            if (currentMission.selectedAnswer === undefined) {
+                alert('Please select an answer!');
+                return;
+            }
+            
+            const quiz = currentMission.quiz;
+            const isCorrect = currentMission.selectedAnswer === quiz.correct;
+            
+            if (isCorrect) {
+                // Correct answer
+                userProgress.xp += currentMission.xp;
+                userProgress.completedMissions.push(currentMission.id);
+                
+                // Check for level up
+                const newLevel = Math.floor(userProgress.xp / 100) + 1;
+                if (newLevel > userProgress.level) {
+                    userProgress.level = newLevel;
+                    showLevelUp();
+                }
+                
+                // Show success message
+                showAITutorResponse(`🎉 Excellent! You got it right! You earned ${currentMission.xp} XP. ${quiz.explanation}`);
+                
+                // Play success sound (simulated)
+                playSound('success');
+                
+                // Update UI
+                updateUserInterface();
+                saveUserProgress();
+                
+            } else {
+                // Wrong answer - show hint
+                showAITutorResponse(`🤔 Not quite right, but that's okay! Let me help you understand: ${quiz.explanation}`);
+                playSound('hint');
+            }
+        }
+
+        function showAITutorResponse(message) {
+            const aiTutorHint = document.getElementById('ai-tutor-hint');
+            const hintText = document.getElementById('hint-text');
+            hintText.textContent = message;
+            aiTutorHint.classList.remove('hidden');
+        }
+
+        function showLevelUp() {
+            // Create level up animation
+            const levelUpDiv = document.createElement('div');
+            levelUpDiv.className = 'fixed inset-0 bg-black bg-opacity-50 z-50 flex items-center justify-center';
+            levelUpDiv.innerHTML = `
+                <div class="bg-white rounded-2xl p-8 text-center max-w-md mx-4">
+                    <div class="text-6xl mb-4 level-up">🎉</div>
+                    <h2 class="text-3xl font-bold text-gray-800 mb-2">Level Up!</h2>
+                    <p class="text-xl text-gray-600 mb-4">You're now level ${userProgress.level}!</p>
+                    <button onclick="this.parentElement.parentElement.remove()" class="bg-gradient-to-r from-green-500 to-blue-600 text-white px-6 py-3 rounded-xl font-semibold">
+                        Awesome!
+                    </button>
+                </div>
+            `;
+            document.body.appendChild(levelUpDiv);
+            playSound('levelup');
+        }
+
+        function playSound(type) {
+            // Simulate sound effects with visual feedback
+            const soundDiv = document.createElement('div');
+            soundDiv.className = 'fixed top-4 right-4 text-2xl z-50';
+            
+            switch(type) {
+                case 'success':
+                    soundDiv.textContent = '🔔';
+                    soundDiv.classList.add('bounce');
+                    break;
+                case 'hint':
+                    soundDiv.textContent = '💡';
+                    soundDiv.classList.add('pulse');
+                    break;
+                case 'levelup':
+                    soundDiv.textContent = '🎊';
+                    soundDiv.classList.add('level-up');
+                    break;
+            }
+            
+            document.body.appendChild(soundDiv);
+            setTimeout(() => soundDiv.remove(), 2000);
+        }
+
+        function loadLeaderboard() {
+            const leaderboard = document.getElementById('leaderboard');
+            // Simulate leaderboard data
+            const leaderboardData = [
+                { name: 'Alex', school: 'Rural Elementary', level: 5, xp: 450 },
+                { name: userProgress.name, school: userProgress.school, level: userProgress.level, xp: userProgress.xp },
+                { name: 'Sam', school: 'Rural Elementary', level: 3, xp: 280 },
+                { name: 'Emma', school: 'Rural Elementary', level: 2, xp: 150 }
+            ].sort((a, b) => b.xp - a.xp);
+            
+            leaderboard.innerHTML = leaderboardData.map((student, index) => `
+                <div class="flex items-center justify-between p-4 border-b border-gray-200 ${index === 0 ? 'bg-yellow-50' : ''}">
+                    <div class="flex items-center space-x-4">
+                        <div class="w-8 h-8 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full flex items-center justify-center text-white font-bold">
+                            ${index + 1}
+                        </div>
+                        <div>
+                            <div class="font-semibold">${student.name}</div>
+                            <div class="text-sm text-gray-600">${student.school}</div>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <div class="font-bold">Level ${student.level}</div>
+                        <div class="text-sm text-gray-600">${student.xp} XP</div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function saveUserProgress() {
+            localStorage.setItem('eduQuestUser', JSON.stringify(userProgress));
+        }
+        
+        function updateParentInterface() {
+            document.getElementById('parent-welcome-text').textContent = `Welcome, ${userProgress.name}!`;
+        }
+        
+        function updateTeacherInterface() {
+            document.getElementById('teacher-welcome-text').textContent = `Welcome, ${userProgress.name}!`;
+        }
+        
+        function loadChildProgress() {
+            // Simulate child data - in real app, this would come from database
+            const childData = sampleStudents.find(s => s.name.toLowerCase().includes(userProgress.childName?.toLowerCase() || 'alex'));
+            if (childData) {
+                document.getElementById('child-level').textContent = childData.level;
+                document.getElementById('child-xp').textContent = childData.xp;
+                document.getElementById('child-completed').textContent = Math.floor(childData.xp / 50); // Estimate based on XP
+                
+                // Load recent activity
+                const activityDiv = document.getElementById('recent-activity');
+                activityDiv.innerHTML = `
+                    <div class="space-y-3">
+                        <div class="flex items-center space-x-3 p-3 bg-green-50 rounded-lg">
+                            <div class="text-green-500">✅</div>
+                            <div>
+                                <p class="font-semibold">Completed Multiplication Basics</p>
+                                <p class="text-sm text-gray-600">2 hours ago • +50 XP</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-3 p-3 bg-blue-50 rounded-lg">
+                            <div class="text-blue-500">🎬</div>
+                            <div>
+                                <p class="font-semibold">Watched Science Video</p>
+                                <p class="text-sm text-gray-600">3 hours ago • Gravity Lesson</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-3 p-3 bg-purple-50 rounded-lg">
+                            <div class="text-purple-500">🏆</div>
+                            <div>
+                                <p class="font-semibold">Earned "Math Master" Badge</p>
+                                <p class="text-sm text-gray-600">1 day ago • Level 3 Achievement</p>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+        }
+        
+        function loadClassData() {
+            // Update class overview stats
+            document.getElementById('total-students').textContent = sampleStudents.length;
+            document.getElementById('active-quests').textContent = quests.length;
+            const avgLevel = Math.round(sampleStudents.reduce((sum, s) => sum + s.level, 0) / sampleStudents.length);
+            document.getElementById('avg-level').textContent = avgLevel;
+            document.getElementById('completion-rate').textContent = '85%';
+            
+            // Load class leaderboard
+            const leaderboard = document.getElementById('class-leaderboard');
+            leaderboard.innerHTML = sampleStudents
+                .sort((a, b) => b.xp - a.xp)
+                .map((student, index) => `
+                    <div class="flex items-center justify-between p-3 border-b border-gray-200 ${index === 0 ? 'bg-yellow-50' : ''}">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-8 h-8 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full flex items-center justify-center text-white font-bold">
+                                ${index + 1}
+                            </div>
+                            <div>
+                                <div class="font-semibold">${student.name}</div>
+                                <div class="text-sm text-gray-600">${student.school}</div>
+                            </div>
+                        </div>
+                        <div class="text-right">
+                            <div class="font-bold">Level ${student.level}</div>
+                            <div class="text-sm text-gray-600">${student.xp} XP</div>
+                        </div>
+                    </div>
+                `).join('');
+            
+            // Load student progress table
+            const studentsTable = document.getElementById('students-table');
+            studentsTable.innerHTML = sampleStudents.map(student => `
+                <tr>
+                    <td class="px-6 py-4 whitespace-nowrap">
+                        <div class="font-medium text-gray-900">${student.name}</div>
+                        <div class="text-sm text-gray-500">${student.email}</div>
+                    </td>
+                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-900">${student.level}</td>
+                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-900">${student.xp}</td>
+                    <td class="px-6 py-4 whitespace-nowrap">
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="bg-blue-600 h-2 rounded-full" style="width: ${(student.xp / 500) * 100}%"></div>
+                        </div>
+                    </td>
+                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">${student.lastActive}</td>
+                </tr>
+            `).join('');
+        }
+        
+        function logout() {
+            localStorage.removeItem('eduQuestUser');
+            currentUser = null;
+            currentUserRole = 'student';
+            userProgress = {
+                level: 1,
+                xp: 0,
+                completedMissions: [],
+                achievements: [],
+                school: '',
+                name: '',
+                email: '',
+                role: 'student'
+            };
+            
+            // Hide all dashboards
+            document.getElementById('dashboard').classList.add('hidden');
+            document.getElementById('parent-dashboard').classList.add('hidden');
+            document.getElementById('teacher-dashboard').classList.add('hidden');
+            
+            // Show login screen
+            document.getElementById('login-screen').classList.remove('hidden');
+            resetLoginForms();
+        }
+        
+        function resetLoginForms() {
+            // Reset all forms
+            document.getElementById('student-name').value = '';
+            document.getElementById('school-name').value = '';
+            document.getElementById('student-email').value = '';
+            document.getElementById('parent-name').value = '';
+            document.getElementById('parent-email').value = '';
+            document.getElementById('child-name').value = '';
+            document.getElementById('teacher-name').value = '';
+            document.getElementById('teacher-email').value = '';
+            document.getElementById('teacher-school').value = '';
+            
+            // Reset role selection
+            switchRole('student');
+        }
+        
+        function switchRole(role) {
+            currentUserRole = role;
+            
+            // Update role buttons
+            document.querySelectorAll('[id^="role-"]').forEach(btn => {
+                btn.classList.remove('bg-blue-500', 'bg-green-500', 'bg-purple-500', 'text-white');
+                btn.classList.add('border-gray-200', 'text-gray-600');
+            });
+            
+            const roleBtn = document.getElementById(`role-${role}`);
+            if (roleBtn) {
+                roleBtn.classList.add(role === 'student' ? 'bg-blue-500' : role === 'parent' ? 'bg-green-500' : 'bg-purple-500', 'text-white');
+                roleBtn.classList.remove('border-gray-200', 'text-gray-600');
+            }
+            
+            // Show/hide forms
+            document.getElementById('student-login').classList.toggle('hidden', role !== 'student');
+            document.getElementById('parent-login').classList.toggle('hidden', role !== 'parent');
+            document.getElementById('teacher-login').classList.toggle('hidden', role !== 'teacher');
+        }
+
+        // AI Tutor functionality
+        function getAIResponse(userInput) {
+            const input = userInput.toLowerCase();
+            
+            // Simple keyword matching for offline responses
+            if (input.includes('multiplication') || input.includes('multiply')) {
+                return knowledgeBase.math.multiplication.explanation + " " + 
+                       knowledgeBase.math.multiplication.examples[0];
+            } else if (input.includes('addition') || input.includes('add')) {
+                return knowledgeBase.math.addition.explanation + " " + 
+                       knowledgeBase.math.addition.examples[0];
+            } else if (input.includes('fraction')) {
+                return knowledgeBase.math.fractions.explanation + " " + 
+                       knowledgeBase.math.fractions.examples[0];
+            } else if (input.includes('gravity')) {
+                return knowledgeBase.science.gravity.explanation + " " + 
+                       knowledgeBase.science.gravity.examples[0];
+            } else if (input.includes('plant') || input.includes('photosynthesis')) {
+                return knowledgeBase.science.photosynthesis.explanation + " " + 
+                       knowledgeBase.science.photosynthesis.examples[0];
+            } else {
+                return "I'd love to help you learn! Try asking about math topics like multiplication, addition, or fractions, or science topics like gravity or plants. What specific topic interests you?";
+            }
+        }
+
+        // Event listeners
+        document.addEventListener('DOMContentLoaded', initApp);
+
+        // Role selection buttons
+        document.getElementById('role-student').onclick = () => switchRole('student');
+        document.getElementById('role-parent').onclick = () => switchRole('parent');
+        document.getElementById('role-teacher').onclick = () => switchRole('teacher');
+
+        // Student login
+        document.getElementById('start-learning').onclick = () => {
+            const name = document.getElementById('student-name').value;
+            const school = document.getElementById('school-name').value;
+            const email = document.getElementById('student-email').value;
+            
+            if (!name || !school) {
+                alert('Please enter both your name and school!');
+                return;
+            }
+            
+            userProgress.name = name;
+            userProgress.school = school;
+            userProgress.email = email;
+            userProgress.role = 'student';
+            currentUser = { ...userProgress };
+            saveUserProgress();
+            showDashboard();
+        };
+
+        // Parent login
+        document.getElementById('parent-access').onclick = () => {
+            const name = document.getElementById('parent-name').value;
+            const email = document.getElementById('parent-email').value;
+            const childName = document.getElementById('child-name').value;
+            
+            if (!name || !email || !childName) {
+                alert('Please fill in all fields!');
+                return;
+            }
+            
+            userProgress.name = name;
+            userProgress.email = email;
+            userProgress.childName = childName;
+            userProgress.role = 'parent';
+            currentUser = { ...userProgress };
+            saveUserProgress();
+            showParentDashboard();
+        };
+
+        // Teacher login
+        document.getElementById('teacher-access').onclick = () => {
+            const name = document.getElementById('teacher-name').value;
+            const email = document.getElementById('teacher-email').value;
+            const school = document.getElementById('teacher-school').value;
+            
+            if (!name || !email || !school) {
+                alert('Please fill in all fields!');
+                return;
+            }
+            
+            userProgress.name = name;
+            userProgress.email = email;
+            userProgress.school = school;
+            userProgress.role = 'teacher';
+            currentUser = { ...userProgress };
+            saveUserProgress();
+            showTeacherDashboard();
+        };
+
+        // Logout buttons
+        document.getElementById('student-logout').onclick = logout;
+        document.getElementById('parent-logout').onclick = logout;
+        document.getElementById('teacher-logout').onclick = logout;
+
+        // YouTube video button
+        document.getElementById('watch-video-btn').onclick = () => {
+            if (currentMission && currentMission.videoId) {
+                embedYouTubeVideo(currentMission.videoId);
+            }
+        };
+
+        // Install functionality
+        document.getElementById('install-btn').onclick = () => {
+            installApp();
+        };
+
+        // Share functionality
+        document.getElementById('share-btn').onclick = () => {
+            openShareModal();
+        };
+
+        document.getElementById('close-share').onclick = () => {
+            document.getElementById('share-modal').classList.add('hidden');
+        };
+
+        document.getElementById('copy-link').onclick = () => {
+            copyToClipboard();
+        };
+
+        // Social sharing buttons
+        document.getElementById('share-whatsapp').onclick = () => shareToWhatsApp();
+        document.getElementById('share-telegram').onclick = () => shareToTelegram();
+        document.getElementById('share-facebook').onclick = () => shareToFacebook();
+        document.getElementById('share-twitter').onclick = () => shareToTwitter();
+
+        function openShareModal() {
+            // Generate shareable link - use a placeholder for now, will be updated when deployed
+            const shareableUrl = getShareableUrl();
+            const isLocal = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
+            
+            document.getElementById('share-url').value = shareableUrl;
+            document.getElementById('share-modal').classList.remove('hidden');
+            
+            // Show deployment notice if running locally
+            const deploymentNotice = document.getElementById('deployment-notice');
+            const urlNote = document.getElementById('url-note');
+            
+            if (isLocal) {
+                deploymentNotice.classList.remove('hidden');
+                urlNote.classList.remove('hidden');
+            } else {
+                deploymentNotice.classList.add('hidden');
+                urlNote.classList.add('hidden');
+            }
+        }
+
+        function getShareableUrl() {
+            // Check if we're running locally or on a deployed site
+            if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
+                // For local development, provide instructions for deployment
+                return 'https://your-username.github.io/saarthi'; // Replace with actual deployed URL
+            } else {
+                // For deployed sites, use the actual URL
+                return window.location.href;
+            }
+        }
+
+        function copyToClipboard() {
+            const urlInput = document.getElementById('share-url');
+            urlInput.select();
+            urlInput.setSelectionRange(0, 99999); // For mobile devices
+            
+            try {
+                navigator.clipboard.writeText(urlInput.value).then(() => {
+                    showNotification('Link copied to clipboard! 📋', 'success');
+                });
+            } catch (err) {
+                // Fallback for older browsers
+                document.execCommand('copy');
+                showNotification('Link copied to clipboard! 📋', 'success');
+            }
+        }
+
+        function shareToWhatsApp() {
+            const message = document.getElementById('share-message').value;
+            const url = getShareableUrl();
+            const whatsappUrl = `https://wa.me/?text=${encodeURIComponent(message + ' ' + url)}`;
+            window.open(whatsappUrl, '_blank');
+            showNotification('Opening WhatsApp... 📱', 'info');
+        }
+
+        function shareToTelegram() {
+            const message = document.getElementById('share-message').value;
+            const url = getShareableUrl();
+            const telegramUrl = `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(message)}`;
+            window.open(telegramUrl, '_blank');
+            showNotification('Opening Telegram... ✈️', 'info');
+        }
+
+        function shareToFacebook() {
+            const url = getShareableUrl();
+            const facebookUrl = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`;
+            window.open(facebookUrl, '_blank');
+            showNotification('Opening Facebook... 📘', 'info');
+        }
+
+        function shareToTwitter() {
+            const message = document.getElementById('share-message').value;
+            const url = getShareableUrl();
+            const twitterUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(message)}&url=${encodeURIComponent(url)}`;
+            window.open(twitterUrl, '_blank');
+            showNotification('Opening Twitter... 🐦', 'info');
+        }
+
+        function showNotification(message, type = 'info') {
+            const notification = document.createElement('div');
+            notification.className = `fixed top-4 right-4 z-50 p-4 rounded-lg shadow-lg text-white font-semibold transition-all duration-300`;
+            
+            switch(type) {
+                case 'success':
+                    notification.className += ' bg-green-500';
+                    break;
+                case 'error':
+                    notification.className += ' bg-red-500';
+                    break;
+                default:
+                    notification.className += ' bg-blue-500';
+            }
+            
+            notification.textContent = message;
+            document.body.appendChild(notification);
+            
+            // Auto remove after 3 seconds
+            setTimeout(() => {
+                notification.style.opacity = '0';
+                setTimeout(() => notification.remove(), 300);
+            }, 3000);
+        }
+
+        // Game Functions
+        function openGame(game) {
+            currentGame = game;
+            gameScore = 0;
+            gameTime = 0;
+            
+            document.getElementById('game-title').textContent = game.title;
+            document.getElementById('score-value').textContent = gameScore;
+            
+            // Load game content based on game type
+            loadGameContent(game.gameType);
+            
+            document.getElementById('game-modal').classList.remove('hidden');
+        }
+
+        function loadGameContent(gameType) {
+            const gameContent = document.getElementById('game-content');
+            
+            switch(gameType) {
+                case 'mathAdventure':
+                    loadMathAdventureGame(gameContent);
+                    break;
+                case 'wordBuilder':
+                    loadWordBuilderGame(gameContent);
+                    break;
+                case 'memoryPlanets':
+                    loadMemoryPlanetsGame(gameContent);
+                    break;
+                case 'numberRace':
+                    loadNumberRaceGame(gameContent);
+                    break;
+                case 'storyCreator':
+                    loadStoryCreatorGame(gameContent);
+                    break;
+                case 'animalGuess':
+                    loadAnimalGuessGame(gameContent);
+                    break;
+            }
+        }
+
+        // Math Adventure Game
+        function loadMathAdventureGame(container) {
+            const mathProblems = [
+                { question: "What is 5 + 3?", options: ["7", "8", "9", "6"], correct: 1 },
+                { question: "What is 12 - 4?", options: ["7", "8", "9", "6"], correct: 1 },
+                { question: "What is 6 × 2?", options: ["10", "12", "14", "8"], correct: 1 },
+                { question: "What is 15 ÷ 3?", options: ["4", "5", "6", "3"], correct: 1 },
+                { question: "What is 7 + 8?", options: ["14", "15", "16", "13"], correct: 1 }
+            ];
+            
+            let currentProblem = 0;
+            let correctAnswers = 0;
+            
+            function showProblem() {
+                if (currentProblem >= mathProblems.length) {
+                    showGameResults();
+                    return;
+                }
+                
+                const problem = mathProblems[currentProblem];
+                container.innerHTML = `
+                    <div class="text-center">
+                        <div class="mb-6">
+                            <div class="text-6xl mb-4 emoji-bounce">⚔️</div>
+                            <h3 class="text-2xl font-bold mb-4">Hero's Quest: Problem ${currentProblem + 1} of ${mathProblems.length}</h3>
+                            <div class="bg-blue-100 p-6 rounded-2xl mb-6">
+                                <p class="text-3xl font-bold text-gray-800 mb-4">${problem.question}</p>
+                                <div class="grid grid-cols-2 gap-4">
+                                    ${problem.options.map((option, index) => `
+                                        <button class="answer-btn p-4 bg-white border-2 border-gray-300 rounded-xl hover:border-blue-500 hover:bg-blue-50 transition-all duration-300 text-xl font-semibold" data-answer="${index}">
+                                            ${option}
+                                        </button>
+                                    `).join('')}
+                                </div>
+                            </div>
+                            <div class="flex justify-center items-center space-x-4">
+                                <div class="text-lg font-semibold">Progress: ${currentProblem + 1}/${mathProblems.length}</div>
+                                <div class="text-lg font-semibold text-green-600">Correct: ${correctAnswers}</div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                
+                // Add click handlers
+                container.querySelectorAll('.answer-btn').forEach(btn => {
+                    btn.onclick = () => {
+                        const selectedAnswer = parseInt(btn.dataset.answer);
+                        if (selectedAnswer === problem.correct) {
+                            correctAnswers++;
+                            gameScore += 10;
+                            btn.classList.add('bg-green-500', 'text-white', 'border-green-500');
+                            showNotification('Correct! +10 points! 🎉', 'success');
+                        } else {
+                            btn.classList.add('bg-red-500', 'text-white', 'border-red-500');
+                            showNotification('Try again next time! 💪', 'error');
+                        }
+                        
+                        // Show correct answer
+                        container.querySelectorAll('.answer-btn').forEach(b => {
+                            if (parseInt(b.dataset.answer) === problem.correct) {
+                                b.classList.add('bg-green-500', 'text-white', 'border-green-500');
+                            }
+                        });
+                        
+                        setTimeout(() => {
+                            currentProblem++;
+                            showProblem();
+                        }, 1500);
+                    };
+                });
+            }
+            
+            function showGameResults() {
+                const finalScore = correctAnswers * 10;
+                const percentage = Math.round((correctAnswers / mathProblems.length) * 100);
+                
+                container.innerHTML = `
+                    <div class="text-center">
+                        <div class="text-6xl mb-4">🏆</div>
+                        <h3 class="text-3xl font-bold mb-4">Quest Complete!</h3>
+                        <div class="bg-gradient-to-r from-yellow-100 to-orange-100 p-6 rounded-2xl mb-6">
+                            <div class="text-4xl font-bold text-green-600 mb-2">${correctAnswers}/${mathProblems.length}</div>
+                            <div class="text-xl font-semibold text-gray-700 mb-4">Correct Answers</div>
+                            <div class="text-3xl font-bold text-blue-600 mb-2">${percentage}%</div>
+                            <div class="text-lg text-gray-600 mb-4">Success Rate</div>
+                            <div class="text-2xl font-bold text-purple-600">Final Score: ${finalScore}</div>
+                        </div>
+                        ${percentage >= 80 ? 
+                            '<div class="text-2xl text-green-600 font-bold">🌟 Excellent Work! You\'re a Math Hero! 🌟</div>' :
+                            percentage >= 60 ?
+                            '<div class="text-2xl text-blue-600 font-bold">👍 Good Job! Keep Practicing! 👍</div>' :
+                            '<div class="text-2xl text-orange-600 font-bold">💪 Keep Learning! You\'ll Get Better! 💪</div>'
+                        }
+                    </div>
+                `;
+                
+                gameScore = finalScore;
+                document.getElementById('score-value').textContent = gameScore;
+            }
+            
+            showProblem();
+        }
+
+        // Word Builder Game
+        function loadWordBuilderGame(container) {
+            const wordSets = [
+                { word: "CAT", letters: ["C", "A", "T", "B", "D"], hint: "A furry pet that says 'meow'" },
+                { word: "DOG", letters: ["D", "O", "G", "L", "M"], hint: "A loyal pet that says 'woof'" },
+                { word: "SUN", letters: ["S", "U", "N", "R", "T"], hint: "Bright star that gives us light" },
+                { word: "TREE", letters: ["T", "R", "E", "E", "L"], hint: "Tall plant with leaves and branches" },
+                { word: "BOOK", letters: ["B", "O", "O", "K", "P"], hint: "Something you read with pages" }
+            ];
+            
+            let currentWordIndex = 0;
+            let correctWords = 0;
+            let selectedLetters = [];
+            
+            function showWord() {
+                if (currentWordIndex >= wordSets.length) {
+                    showWordBuilderResults();
+                    return;
+                }
+                
+                const wordSet = wordSets[currentWordIndex];
+                selectedLetters = [];
+                
+                container.innerHTML = `
+                    <div class="text-center">
+                        <div class="mb-6">
+                            <div class="text-6xl mb-4 emoji-bounce">🧩</div>
+                            <h3 class="text-2xl font-bold mb-4">Word Builder: ${currentWordIndex + 1} of ${wordSets.length}</h3>
+                            <div class="bg-green-100 p-6 rounded-2xl mb-6">
+                                <p class="text-xl font-semibold text-gray-700 mb-4">Hint: ${wordSet.hint}</p>
+                                <div class="mb-6">
+                                    <div class="text-3xl font-bold text-gray-800 mb-4">Your Word:</div>
+                                    <div id="current-word" class="text-4xl font-bold text-blue-600 min-h-[60px] flex items-center justify-center">
+                                        ${'_ '.repeat(wordSet.word.length)}
+                                    </div>
+                                </div>
+                                <div class="grid grid-cols-5 gap-3 mb-6">
+                                    ${wordSet.letters.map((letter, index) => `
+                                        <button class="letter-btn p-4 bg-white border-2 border-gray-300 rounded-xl hover:border-green-500 hover:bg-green-50 transition-all duration-300 text-2xl font-bold" data-letter="${letter}">
+                                            ${letter}
+                                        </button>
+                                    `).join('')}
+                                </div>
+                                <div class="flex justify-center space-x-4">
+                                    <button id="check-word" class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-3 rounded-xl font-semibold transition-colors duration-300">
+                                        ✅ Check Word
+                                    </button>
+                                    <button id="clear-word" class="bg-red-500 hover:bg-red-600 text-white px-6 py-3 rounded-xl font-semibold transition-colors duration-300">
+                                        🗑️ Clear
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="flex justify-center items-center space-x-4">
+                                <div class="text-lg font-semibold">Progress: ${currentWordIndex + 1}/${wordSets.length}</div>
+                                <div class="text-lg font-semibold text-green-600">Correct: ${correctWords}</div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                
+                // Add click handlers
+                container.querySelectorAll('.letter-btn').forEach(btn => {
+                    btn.onclick = () => {
+                        if (selectedLetters.length < wordSet.word.length) {
+                            selectedLetters.push(btn.dataset.letter);
+                            btn.disabled = true;
+                            btn.classList.add('bg-blue-500', 'text-white', 'border-blue-500');
+                            updateCurrentWord();
+                        }
+                    };
+                });
+                
+                document.getElementById('check-word').onclick = () => {
+                    const currentWord = selectedLetters.join('');
+                    if (currentWord === wordSet.word) {
+                        correctWords++;
+                        gameScore += 15;
+                        showNotification('Correct word! +15 points! 🎉', 'success');
+                        setTimeout(() => {
+                            currentWordIndex++;
+                            showWord();
+                        }, 1500);
+                    } else {
+                        showNotification('Not quite right. Try again! 💪', 'error');
+                    }
+                };
+                
+                document.getElementById('clear-word').onclick = () => {
+                    selectedLetters = [];
+                    container.querySelectorAll('.letter-btn').forEach(btn => {
+                        btn.disabled = false;
+                        btn.classList.remove('bg-blue-500', 'text-white', 'border-blue-500');
+                    });
+                    updateCurrentWord();
+                };
+                
+                function updateCurrentWord() {
+                    const wordDisplay = document.getElementById('current-word');
+                    const displayWord = selectedLetters.join(' ') + ' ' + '_ '.repeat(Math.max(0, wordSet.word.length - selectedLetters.length));
+                    wordDisplay.textContent = displayWord;
+                }
+            }
+            
+            function showWordBuilderResults() {
+                const finalScore = correctWords * 15;
+                const percentage = Math.round((correctWords / wordSets.length) * 100);
+                
+                container.innerHTML = `
+                    <div class="text-center">
+                        <div class="text-6xl mb-4">📚</div>
+                        <h3 class="text-3xl font-bold mb-4">Word Building Complete!</h3>
+                        <div class="bg-gradient-to-r from-green-100 to-blue-100 p-6 rounded-2xl mb-6">
+                            <div class="text-4xl font-bold text-green-600 mb-2">${correctWords}/${wordSets.length}</div>
+                            <div class="text-xl font-semibold text-gray-700 mb-4">Words Built Correctly</div>
+                            <div class="text-3xl font-bold text-blue-600 mb-2">${percentage}%</div>
+                            <div class="text-lg text-gray-600 mb-4">Success Rate</div>
+                            <div class="text-2xl font-bold text-purple-600">Final Score: ${finalScore}</div>
+                        </div>
+                        ${percentage >= 80 ? 
+                            '<div class="text-2xl text-green-600 font-bold">🌟 Amazing! You\'re a Word Wizard! 🌟</div>' :
+                            percentage >= 60 ?
+                            '<div class="text-2xl text-blue-600 font-bold">👍 Great Job! Keep Building Words! 👍</div>' :
+                            '<div class="text-2xl text-orange-600 font-bold">💪 Keep Practicing! You\'ll Get Better! 💪</div>'
+                        }
+                    </div>
+                `;
+                
+                gameScore = finalScore;
+                document.getElementById('score-value').textContent = gameScore;
+            }
+            
+            showWord();
+        }
+
+        // Memory Planets Game
+        function loadMemoryPlanetsGame(container) {
+            const planets = [
+                { name: "Mercury", emoji: "☿️", facts: "Closest to the Sun" },
+                { name: "Venus", emoji: "♀️", facts: "Hottest planet" },
+                { name: "Earth", emoji: "🌍", facts: "Our home planet" },
+                { name: "Mars", emoji: "♂️", facts: "The red planet" },
+                { name: "Jupiter", emoji: "♃", facts: "Largest planet" },
+                { name: "Saturn", emoji: "♄", facts: "Has beautiful rings" }
+            ];
+            
+            let gameCards = [];
+            let flippedCards = [];
+            let matchedPairs = 0;
+            let moves = 0;
+            
+            function createGameBoard() {
+                // Create pairs of cards
+                const cardPairs = [...planets, ...planets];
+                gameCards = shuffleArray(cardPairs);
+                
+                container.innerHTML = `
+                    <div class="text-center">
+                        <div class="mb-6">
+                            <div class="text-6xl mb-4 emoji-bounce">🌌</div>
+                            <h3 class="text-2xl font-bold mb-4">Memory Planets</h3>
+                            <p class="text-gray-600 mb-4">Match the planets to learn about our solar system!</p>
+                            <div class="flex justify-center items-center space-x-6 mb-6">
+                                <div class="text-lg font-semibold">Moves: <span id="move-count">${moves}</span></div>
+                                <div class="text-lg font-semibold text-green-600">Matched: <span id="matched-count">${matchedPairs}</span>/6</div>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-3 md:grid-cols-4 gap-4 max-w-md mx-auto">
+                            ${gameCards.map((planet, index) => `
+                                <div class="memory-card aspect-square bg-gradient-to-br from-purple-400 to-blue-500 rounded-xl cursor-pointer flex items-center justify-center text-4xl transform transition-all duration-300 hover:scale-105" 
+                                     data-index="${index}" data-planet="${planet.name}">
+                                    <span class="card-back">🪐</span>
+                                    <span class="card-front hidden">${planet.emoji}</span>
+                                </div>
+                            `).join('')}
+                        </div>
+                        <div id="planet-fact" class="mt-6 text-lg font-semibold text-gray-700 hidden"></div>
+                    </div>
+                `;
+                
+                // Add click handlers
+                container.querySelectorAll('.memory-card').forEach(card => {
+                    card.onclick = () => flipCard(card);
+                });
+            }
+            
+            function flipCard(card) {
+                if (flippedCards.length >= 2 || card.classList.contains('flipped') || card.classList.contains('matched')) {
+                    return;
+                }
+                
+                const index = parseInt(card.dataset.index);
+                const planet = gameCards[index];
+                
+                card.classList.add('flipped');
+                card.querySelector('.card-back').classList.add('hidden');
+                card.querySelector('.card-front').classList.remove('hidden');
+                
+                flippedCards.push({ card, planet });
+                
+                if (flippedCards.length === 2) {
+                    moves++;
+                    document.getElementById('move-count').textContent = moves;
+                    
+                    setTimeout(() => {
+                        checkMatch();
+                    }, 1000);
+                }
+            }
+            
+            function checkMatch() {
+                const [card1, card2] = flippedCards;
+                const planet1 = card1.planet;
+                const planet2 = card2.planet;
+                
+                if (planet1.name === planet2.name) {
+                    // Match found!
+                    card1.card.classList.add('matched');
+                    card2.card.classList.add('matched');
+                    matchedPairs++;
+                    
+                    document.getElementById('matched-count').textContent = matchedPairs;
+                    showNotification(`Great! You matched ${planet1.name}! 🎉`, 'success');
+                    
+                    // Show planet fact
+                    const factDiv = document.getElementById('planet-fact');
+                    factDiv.textContent = `${planet1.name} (${planet1.emoji}): ${planet1.facts}`;
+                    factDiv.classList.remove('hidden');
+                    
+                    gameScore += 20;
+                    document.getElementById('score-value').textContent = gameScore;
+                    
+                    if (matchedPairs === 6) {
+                        setTimeout(() => showMemoryResults(), 1500);
+                    }
+                } else {
+                    // No match
+                    card1.card.classList.remove('flipped');
+                    card2.card.classList.remove('flipped');
+                    card1.card.querySelector('.card-back').classList.remove('hidden');
+                    card1.card.querySelector('.card-front').classList.add('hidden');
+                    card2.card.querySelector('.card-back').classList.remove('hidden');
+                    card2.card.querySelector('.card-front').classList.add('hidden');
+                }
+                
+                flippedCards = [];
+            }
+            
+            function showMemoryResults() {
+                const finalScore = gameScore + Math.max(0, 100 - moves * 5);
+                
+                container.innerHTML = `
+                    <div class="text-center">
+                        <div class="text-6xl mb-4">🪐</div>
+                        <h3 class="text-3xl font-bold mb-4">Solar System Complete!</h3>
+                        <div class="bg-gradient-to-r from-purple-100 to-blue-100 p-6 rounded-2xl mb-6">
+                            <div class="text-4xl font-bold text-green-600 mb-2">6/6</div>
+                            <div class="text-xl font-semibold text-gray-700 mb-4">Planets Matched</div>
+                            <div class="text-3xl font-bold text-blue-600 mb-2">${moves}</div>
+                            <div class="text-lg text-gray-600 mb-4">Total Moves</div>
+                            <div class="text-2xl font-bold text-purple-600">Final Score: ${finalScore}</div>
+                        </div>
+                        ${moves <= 12 ? 
+                            '<div class="text-2xl text-green-600 font-bold">🌟 Amazing! You\'re a Space Expert! 🌟</div>' :
+                            moves <= 20 ?
+                            '<div class="text-2xl text-blue-600 font-bold">👍 Great Job! You know your planets! 👍</div>' :
+                            '<div class="text-2xl text-orange-600 font-bold">💪 Keep Learning! Space is amazing! 💪</div>'
+                        }
+                    </div>
+                `;
+                
+                gameScore = finalScore;
+                document.getElementById('score-value').textContent = gameScore;
+            }
+            
+            function shuffleArray(array) {
+                const shuffled = [...array];
+                for (let i = shuffled.length - 1; i > 0; i--) {
+                    const j = Math.floor(Math.random() * (i + 1));
+                    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+                }
+                return shuffled;
+            }
+            
+            createGameBoard();
+        }
+
+        // Number Race Game
+        function loadNumberRaceGame(container) {
+            const timeLimit = 60; // 60 seconds
+            let timeLeft = timeLimit;
+            let currentProblem = 0;
+            let correctAnswers = 0;
+            let gameActive = true;
+            
+            const problems = [
+                { question: "2 + 3 = ?", answer: 5, options: [4, 5, 6, 7] },
+                { question: "7 - 2 = ?", answer: 5, options: [4, 5, 6, 7] },
+                { question: "3 × 4 = ?", answer: 12, options: [10, 11, 12, 13] },
+                { question: "15 ÷ 3 = ?", answer: 5, options: [4, 5, 6, 7] },
+                { question: "6 + 8 = ?", answer: 14, options: [12, 13, 14, 15] },
+                { question: "9 - 3 = ?", answer: 6, options: [5, 6, 7, 8] },
+                { question: "5 × 2 = ?", answer: 10, options: [8, 9, 10, 11] },
+                { question: "20 ÷ 4 = ?", answer: 5, options: [4, 5, 6, 7] },
+                { question: "4 + 7 = ?", answer: 11, options: [10, 11, 12, 13] },
+                { question: "12 - 5 = ?", answer: 7, options: [6, 7, 8, 9] }
+            ];
+            
+            function showProblem() {
+                if (!gameActive || currentProblem >= problems.length) {
+                    endGame();
+                    return;
+                }
+                
+                const problem = problems[currentProblem];
+                container.innerHTML = `
+                    <div class="text-center">
+                        <div class="mb-6">
+                            <div class="text-6xl mb-4 emoji-bounce">🏃</div>
+                            <h3 class="text-2xl font-bold mb-4">Number Race</h3>
+                            <div class="flex justify-center items-center space-x-6 mb-6">
+                                <div class="text-2xl font-bold text-red-600">⏰ <span id="time-left">${timeLeft}</span>s</div>
+                                <div class="text-lg font-semibold">Problem: <span id="problem-number">${currentProblem + 1}</span>/10</div>
+                                <div class="text-lg font-semibold text-green-600">Correct: ${correctAnswers}</div>
+                            </div>
+                        </div>
+                        <div class="bg-orange-100 p-8 rounded-2xl mb-6 max-w-md mx-auto">
+                            <p class="text-4xl font-bold text-gray-800 mb-6">${problem.question}</p>
+                            <div class="grid grid-cols-2 gap-4">
+                                ${problem.options.map((option, index) => `
+                                    <button class="race-btn p-4 bg-white border-2 border-gray-300 rounded-xl hover:border-orange-500 hover:bg-orange-50 transition-all duration-300 text-2xl font-bold" data-answer="${option}">
+                                        ${option}
+                                    </button>
+                                `).join('')}
+                            </div>
+                        </div>
+                        <div class="text-lg text-gray-600">Race against time! Answer as many as you can! 🏁</div>
+                    </div>
+                `;
+                
+                // Add click handlers
+                container.querySelectorAll('.race-btn').forEach(btn => {
+                    btn.onclick = () => {
+                        if (!gameActive) return;
+                        
+                        const selectedAnswer = parseInt(btn.dataset.answer);
+                        if (selectedAnswer === problem.answer) {
+                            correctAnswers++;
+                            gameScore += 10;
+                            btn.classList.add('bg-green-500', 'text-white', 'border-green-500');
+                            showNotification('Correct! +10 points! 🎉', 'success');
+                        } else {
+                            btn.classList.add('bg-red-500', 'text-white', 'border-red-500');
+                            showNotification('Wrong! Keep going! 💪', 'error');
+                        }
+                        
+                        setTimeout(() => {
+                            currentProblem++;
+                            document.getElementById('score-value').textContent = gameScore;
+                            showProblem();
+                        }, 800);
+                    };
+                });
+            }
+            
+            function startTimer() {
+                gameTimer = setInterval(() => {
+                    timeLeft--;
+                    document.getElementById('time-left').textContent = timeLeft;
+                    
+                    if (timeLeft <= 0) {
+                        gameActive = false;
+                        clearInterval(gameTimer);
+                        endGame();
+                    }
+                }, 1000);
+            }
+            
+            function endGame() {
+                clearInterval(gameTimer);
+                const finalScore = gameScore + (correctAnswers * 5);
+                const percentage = Math.round((correctAnswers / problems.length) * 100);
+                
+                container.innerHTML = `
+                    <div class="text-center">
+                        <div class="text-6xl mb-4">🏁</div>
+                        <h3 class="text-3xl font-bold mb-4">Race Finished!</h3>
+                        <div class="bg-gradient-to-r from-orange-100 to-red-100 p-6 rounded-2xl mb-6">
+                            <div class="text-4xl font-bold text-green-600 mb-2">${correctAnswers}/${problems.length}</div>
+                            <div class="text-xl font-semibold text-gray-700 mb-4">Correct Answers</div>
+                            <div class="text-3xl font-bold text-blue-600 mb-2">${percentage}%</div>
+                            <div class="text-lg text-gray-600 mb-4">Accuracy</div>
+                            <div class="text-2xl font-bold text-purple-600">Final Score: ${finalScore}</div>
+                        </div>
+                        ${percentage >= 80 ? 
+                            '<div class="text-2xl text-green-600 font-bold">🏆 Champion! You\'re a Math Speedster! 🏆</div>' :
+                            percentage >= 60 ?
+                            '<div class="text-2xl text-blue-600 font-bold">👍 Great Speed! Keep Practicing! 👍</div>' :
+                            '<div class="text-2xl text-orange-600 font-bold">💪 Speed Takes Practice! You\'ll Get Faster! 💪</div>'
+                        }
+                    </div>
+                `;
+                
+                gameScore = finalScore;
+                document.getElementById('score-value').textContent = gameScore;
+            }
+            
+            showProblem();
+            startTimer();
+        }
+
+        // Story Creator Game
+        function loadStoryCreatorGame(container) {
+            const storyTemplates = [
+                {
+                    title: "The Magical Forest",
+                    template: "Once upon a time, there was a [adjective] [noun] who lived in a [adjective] forest. One day, they met a [adjective] [animal] who could [verb].",
+                    blanks: [
+                        { word: "adjective", options: ["brave", "kind", "curious", "wise"], correct: 0 },
+                        { word: "noun", options: ["child", "wizard", "princess", "knight"], correct: 0 },
+                        { word: "adjective", options: ["mysterious", "beautiful", "dark", "enchanted"], correct: 0 },
+                        { word: "adjective", options: ["talking", "magical", "friendly", "giant"], correct: 0 },
+                        { word: "animal", options: ["rabbit", "dragon", "owl", "bear"], correct: 0 },
+                        { word: "verb", options: ["fly", "sing", "dance", "talk"], correct: 0 }
+                    ]
+                },
+                {
+                    title: "The Space Adventure",
+                    template: "In the year 3024, a [adjective] [profession] traveled to [place] in their [adjective] spaceship. They discovered a [adjective] alien who taught them to [verb].",
+                    blanks: [
+                        { word: "adjective", options: ["brave", "clever", "young", "experienced"], correct: 0 },
+                        { word: "profession", options: ["astronaut", "scientist", "explorer", "pilot"], correct: 0 },
+                        { word: "place", options: ["Mars", "Jupiter", "the Moon", "another galaxy"], correct: 0 },
+                        { word: "adjective", options: ["shiny", "fast", "huge", "colorful"], correct: 0 },
+                        { word: "adjective", options: ["friendly", "wise", "tiny", "green"], correct: 0 },
+                        { word: "verb", options: ["communicate", "build", "explore", "learn"], correct: 0 }
+                    ]
+                }
+            ];
+            
+            let currentStoryIndex = 0;
+            let currentBlankIndex = 0;
+            let userChoices = [];
+            let completedStories = 0;
+            
+            function showStory() {
+                if (currentStoryIndex >= storyTemplates.length) {
+                    showStoryResults();
+                    return;
+                }
+                
+                const story = storyTemplates[currentStoryIndex];
+                const blank = story.blanks[currentBlankIndex];
+                
+                container.innerHTML = `
+                    <div class="text-center">
+                        <div class="mb-6">
+                            <div class="text-6xl mb-4 emoji-bounce">📚</div>
+                            <h3 class="text-2xl font-bold mb-4">${story.title}</h3>
+                            <p class="text-gray-600 mb-6">Help create an amazing story by choosing the right words!</p>
+                            <div class="flex justify-center items-center space-x-4 mb-6">
+                                <div class="text-lg font-semibold">Story: ${currentStoryIndex + 1}/${storyTemplates.length}</div>
+                                <div class="text-lg font-semibold text-green-600">Word: ${currentBlankIndex + 1}/${story.blanks.length}</div>
+                            </div>
+                        </div>
+                        <div class="bg-purple-100 p-6 rounded-2xl mb-6 max-w-md mx-auto">
+                            <p class="text-xl font-semibold text-gray-700 mb-4">Choose a ${blank.word}:</p>
+                            <div class="grid grid-cols-2 gap-3">
+                                ${blank.options.map((option, index) => `
+                                    <button class="story-btn p-3 bg-white border-2 border-gray-300 rounded-lg hover:border-purple-500 hover:bg-purple-50 transition-all duration-300 text-lg font-semibold" data-choice="${index}">
+                                        ${option}
+                                    </button>
+                                `).join('')}
+                            </div>
+                        </div>
+                        <div class="text-sm text-gray-500">Each choice will create a unique story! ✨</div>
+                    </div>
+                `;
+                
+                // Add click handlers
+                container.querySelectorAll('.story-btn').forEach(btn => {
+                    btn.onclick = () => {
+                        const choiceIndex = parseInt(btn.dataset.choice);
+                        userChoices.push(blank.options[choiceIndex]);
+                        
+                        btn.classList.add('bg-purple-500', 'text-white', 'border-purple-500');
+                        showNotification('Great choice! 📝', 'success');
+                        
+                        setTimeout(() => {
+                            currentBlankIndex++;
+                            if (currentBlankIndex >= story.blanks.length) {
+                                showCompletedStory();
+                            } else {
+                                showStory();
+                            }
+                        }, 1000);
+                    };
+                });
+            }
+            
+            function showCompletedStory() {
+                const story = storyTemplates[currentStoryIndex];
+                let completedStory = story.template;
+                
+                // Replace blanks with user choices
+                story.blanks.forEach((blank, index) => {
+                    completedStory = completedStory.replace(`[${blank.word}]`, userChoices[index]);
+                });
+                
+                container.innerHTML = `
+                    <div class="text-center">
+                        <div class="text-6xl mb-4">✨</div>
+                        <h3 class="text-2xl font-bold mb-4">Your Story: ${story.title}</h3>
+                        <div class="bg-gradient-to-r from-purple-100 to-pink-100 p-6 rounded-2xl mb-6 max-w-2xl mx-auto">
+                            <p class="text-lg text-gray-700 leading-relaxed">${completedStory}</p>
+                        </div>
+                        <button id="next-story" class="bg-purple-500 hover:bg-purple-600 text-white px-6 py-3 rounded-lg font-semibold transition-colors duration-300">
+                            ${currentStoryIndex < storyTemplates.length - 1 ? 'Next Story' : 'See Results'}
+                        </button>
+                    </div>
+                `;
+                
+                document.getElementById('next-story').onclick = () => {
+                    completedStories++;
+                    gameScore += 30;
+                    currentStoryIndex++;
+                    currentBlankIndex = 0;
+                    userChoices = [];
+                    showStory();
+                };
+            }
+            
+            function showStoryResults() {
+                const finalScore = gameScore;
+                
+                container.innerHTML = `
+                    <div class="text-center">
+                        <div class="text-6xl mb-4">📖</div>
+                        <h3 class="text-3xl font-bold mb-4">Story Creation Complete!</h3>
+                        <div class="bg-gradient-to-r from-purple-100 to-pink-100 p-6 rounded-2xl mb-6">
+                            <div class="text-4xl font-bold text-green-600 mb-2">${completedStories}/${storyTemplates.length}</div>
+                            <div class="text-xl font-semibold text-gray-700 mb-4">Stories Created</div>
+                            <div class="text-2xl font-bold text-purple-600">Final Score: ${finalScore}</div>
+                        </div>
+                        <div class="text-2xl text-green-600 font-bold">🌟 Amazing! You're a Story Wizard! 🌟</div>
+                    </div>
+                `;
+                
+                gameScore = finalScore;
+                document.getElementById('score-value').textContent = gameScore;
+            }
+            
+            showStory();
+        }
+
+        // Animal Guess Game
+        function loadAnimalGuessGame(container) {
+            const animals = [
+                {
+                    name: "Lion",
+                    emoji: "🦁",
+                    clues: ["I am the king of the jungle", "I have a big mane", "I roar very loudly", "I live in Africa"],
+                    habitat: "Savanna"
+                },
+                {
+                    name: "Penguin",
+                    emoji: "🐧",
+                    clues: ["I can't fly but I'm a great swimmer", "I live where it's very cold", "I'm black and white", "I waddle when I walk"],
+                    habitat: "Antarctica"
+                },
+                {
+                    name: "Elephant",
+                    emoji: "🐘",
+                    clues: ["I'm the largest land animal", "I have a long trunk", "I have big ears", "I remember everything"],
+                    habitat: "Savanna/Forest"
+                },
+                {
+                    name: "Dolphin",
+                    emoji: "🐬",
+                    clues: ["I live in the ocean", "I'm very intelligent", "I make clicking sounds", "I can jump high out of water"],
+                    habitat: "Ocean"
+                },
+                {
+                    name: "Kangaroo",
+                    emoji: "🦘",
+                    clues: ["I hop on two legs", "I carry my baby in a pouch", "I live in Australia", "I'm very good at jumping"],
+                    habitat: "Australia"
+                }
+            ];
+            
+            let currentAnimalIndex = 0;
+            let currentClueIndex = 0;
+            let correctGuesses = 0;
+            let userGuess = "";
+            
+            function showAnimalClue() {
+                if (currentAnimalIndex >= animals.length) {
+                    showAnimalResults();
+                    return;
+                }
+                
+                const animal = animals[currentAnimalIndex];
+                const clue = animal.clues[currentClueIndex];
+                
+                container.innerHTML = `
+                    <div class="text-center">
+                        <div class="mb-6">
+                            <div class="text-6xl mb-4 emoji-bounce">🐾</div>
+                            <h3 class="text-2xl font-bold mb-4">Animal Guess</h3>
+                            <p class="text-gray-600 mb-6">Guess the animal from the clues!</p>
+                            <div class="flex justify-center items-center space-x-4 mb-6">
+                                <div class="text-lg font-semibold">Animal: ${currentAnimalIndex + 1}/${animals.length}</div>
+                                <div class="text-lg font-semibold text-green-600">Clue: ${currentClueIndex + 1}/${animal.clues.length}</div>
+                            </div>
+                        </div>
+                        <div class="bg-green-100 p-6 rounded-2xl mb-6 max-w-md mx-auto">
+                            <p class="text-xl font-semibold text-gray-700 mb-4">Clue ${currentClueIndex + 1}:</p>
+                            <p class="text-lg text-gray-600 mb-6">"${clue}"</p>
+                            <div class="space-y-3">
+                                <input type="text" id="animal-guess" placeholder="Type your guess here..." 
+                                       class="w-full p-3 border border-gray-300 rounded-lg text-center text-lg">
+                                <div class="flex space-x-3">
+                                    <button id="submit-guess" class="flex-1 bg-green-500 hover:bg-green-600 text-white px-4 py-3 rounded-lg font-semibold transition-colors duration-300">
+                                        🎯 Guess
+                                    </button>
+                                    <button id="next-clue" class="flex-1 bg-blue-500 hover:bg-blue-600 text-white px-4 py-3 rounded-lg font-semibold transition-colors duration-300">
+                                        💡 Next Clue
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="text-sm text-gray-500">Try to guess with fewer clues for more points! 🏆</div>
+                    </div>
+                `;
+                
+                // Add event handlers
+                document.getElementById('submit-guess').onclick = () => {
+                    userGuess = document.getElementById('animal-guess').value.trim().toLowerCase();
+                    checkGuess();
+                };
+                
+                document.getElementById('next-clue').onclick = () => {
+                    currentClueIndex++;
+                    if (currentClueIndex >= animal.clues.length) {
+                        revealAnswer();
+                    } else {
+                        showAnimalClue();
+                    }
+                };
+                
+                // Enter key support
+                document.getElementById('animal-guess').onkeypress = (e) => {
+                    if (e.key === 'Enter') {
+                        userGuess = document.getElementById('animal-guess').value.trim().toLowerCase();
+                        checkGuess();
+                    }
+                };
+            }
+            
+            function checkGuess() {
+                const animal = animals[currentAnimalIndex];
+                if (userGuess === animal.name.toLowerCase()) {
+                    correctGuesses++;
+                    const points = Math.max(10, 50 - (currentClueIndex * 10));
+                    gameScore += points;
+                    showNotification(`Correct! You guessed ${animal.name}! +${points} points! 🎉`, 'success');
+                    setTimeout(() => {
+                        currentAnimalIndex++;
+                        currentClueIndex = 0;
+                        showAnimalClue();
+                    }, 2000);
+                } else {
+                    showNotification('Not quite right. Try another clue! 💪', 'error');
+                    document.getElementById('animal-guess').value = '';
+                }
+            }
+            
+            function revealAnswer() {
+                const animal = animals[currentAnimalIndex];
+                container.innerHTML = `
+                    <div class="text-center">
+                        <div class="text-6xl mb-4">🤔</div>
+                        <h3 class="text-2xl font-bold mb-4">Time's Up!</h3>
+                        <div class="bg-yellow-100 p-6 rounded-2xl mb-6 max-w-md mx-auto">
+                            <p class="text-2xl mb-4">The answer was: ${animal.emoji} ${animal.name}</p>
+                            <p class="text-lg text-gray-600 mb-2">Habitat: ${animal.habitat}</p>
+                            <p class="text-sm text-gray-500">Don't worry, you'll get it next time!</p>
+                        </div>
+                        <button id="next-animal" class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold transition-colors duration-300">
+                            Next Animal
+                        </button>
+                    </div>
+                `;
+                
+                document.getElementById('next-animal').onclick = () => {
+                    currentAnimalIndex++;
+                    currentClueIndex = 0;
+                    showAnimalClue();
+                };
+            }
+            
+            function showAnimalResults() {
+                const finalScore = gameScore;
+                const percentage = Math.round((correctGuesses / animals.length) * 100);
+                
+                container.innerHTML = `
+                    <div class="text-center">
+                        <div class="text-6xl mb-4">🎯</div>
+                        <h3 class="text-3xl font-bold mb-4">Animal Quiz Complete!</h3>
+                        <div class="bg-gradient-to-r from-green-100 to-blue-100 p-6 rounded-2xl mb-6">
+                            <div class="text-4xl font-bold text-green-600 mb-2">${correctGuesses}/${animals.length}</div>
+                            <div class="text-xl font-semibold text-gray-700 mb-4">Animals Guessed</div>
+                            <div class="text-3xl font-bold text-blue-600 mb-2">${percentage}%</div>
+                            <div class="text-lg text-gray-600 mb-4">Success Rate</div>
+                            <div class="text-2xl font-bold text-purple-600">Final Score: ${finalScore}</div>
+                        </div>
+                        ${percentage >= 80 ? 
+                            '<div class="text-2xl text-green-600 font-bold">🌟 Amazing! You\'re an Animal Expert! 🌟</div>' :
+                            percentage >= 60 ?
+                            '<div class="text-2xl text-blue-600 font-bold">👍 Great Job! You know your animals! 👍</div>' :
+                            '<div class="text-2xl text-orange-600 font-bold">💪 Keep Learning! Animals are fascinating! 💪</div>'
+                        }
+                    </div>
+                `;
+                
+                gameScore = finalScore;
+                document.getElementById('score-value').textContent = gameScore;
+            }
+            
+            showAnimalClue();
+        }
+
+        // Game Modal Event Handlers
+        document.getElementById('close-game').onclick = () => {
+            document.getElementById('game-modal').classList.add('hidden');
+            if (gameTimer) {
+                clearInterval(gameTimer);
+                gameTimer = null;
+            }
+        };
+
+        document.getElementById('game-restart').onclick = () => {
+            if (currentGame) {
+                loadGameContent(currentGame.gameType);
+                gameScore = 0;
+                gameTime = 0;
+                document.getElementById('score-value').textContent = gameScore;
+            }
+        };
+
+        document.getElementById('game-submit').onclick = () => {
+            // Add XP to user progress
+            if (currentGame && gameScore > 0) {
+                userProgress.xp += gameScore;
+                updateUserInterface();
+                showNotification(`Great job! You earned ${gameScore} XP! 🎉`, 'success');
+            }
+            document.getElementById('game-modal').classList.add('hidden');
+        };
+
+        document.getElementById('close-quest').onclick = () => {
+            document.getElementById('quest-modal').classList.add('hidden');
+        };
+
+        document.getElementById('close-mission').onclick = () => {
+            document.getElementById('mission-modal').classList.add('hidden');
+        };
+
+        document.getElementById('submit-quiz').onclick = submitQuiz;
+
+        document.getElementById('ai-send').onclick = () => {
+            const input = document.getElementById('ai-input');
+            const message = input.value.trim();
+            
+            if (!message) return;
+            
+            // Add user message to chat
+            const chat = document.getElementById('ai-chat');
+            const userMessage = document.createElement('div');
+            userMessage.className = 'flex justify-end';
+            userMessage.innerHTML = `
+                <div class="bg-blue-500 text-white p-3 rounded-2xl max-w-xs">
+                    <p>${message}</p>
+                </div>
+            `;
+            chat.appendChild(userMessage);
+            
+            // Get AI response
+            const aiResponse = getAIResponse(message);
+            
+            // Add AI response to chat
+            setTimeout(() => {
+                const aiMessage = document.createElement('div');
+                aiMessage.className = 'ai-bubble p-4 rounded-2xl';
+                aiMessage.innerHTML = `
+                    <div class="flex items-start space-x-3">
+                        <div class="w-8 h-8 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full flex items-center justify-center text-white text-sm font-bold">AI</div>
+                        <div>
+                            <p class="text-gray-800">${aiResponse}</p>
+                        </div>
+                    </div>
+                `;
+                chat.appendChild(aiMessage);
+                chat.scrollTop = chat.scrollHeight;
+            }, 1000);
+            
+            input.value = '';
+        };
+
+        // Navigation
+        document.querySelectorAll('.nav-btn').forEach(btn => {
+            btn.onclick = () => {
+                document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                
+                document.querySelectorAll('.section').forEach(s => s.classList.add('hidden'));
+                document.getElementById(btn.dataset.section + '-section').classList.remove('hidden');
+            };
+        });
+
+        // Parent Navigation
+        document.querySelectorAll('.parent-nav-btn').forEach(btn => {
+            btn.onclick = () => {
+                document.querySelectorAll('.parent-nav-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                
+                document.querySelectorAll('.parent-section').forEach(s => s.classList.add('hidden'));
+                document.getElementById(btn.dataset.section + '-section').classList.remove('hidden');
+            };
+        });
+
+        // Teacher Navigation
+        document.querySelectorAll('.teacher-nav-btn').forEach(btn => {
+            btn.onclick = () => {
+                document.querySelectorAll('.teacher-nav-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                
+                document.querySelectorAll('.teacher-section').forEach(s => s.classList.add('hidden'));
+                document.getElementById(btn.dataset.section + '-section').classList.remove('hidden');
+            };
+        });
+
+        // Enter key for AI input
+        document.getElementById('ai-input').onkeypress = (e) => {
+            if (e.key === 'Enter') {
+                document.getElementById('ai-send').click();
+            }
+        };
+    </script>
+</body>
+</html>
+
